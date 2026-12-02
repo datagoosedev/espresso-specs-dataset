@@ -1,0 +1,54 @@
+sku_id,brand,model,price_usd,price_tier,boiler_type,pid,heat_up_time_min,portafilter_diameter_mm,boiler_capacity_ml,factory_opv_pressure_bar,opv_external_adjustment,steam_heat_up_time_sec,preinfusion_support,video_count,citation_count,canonical_url
+delonghi-stilosa,De'Longhi,Stilosa,99.95,budget,single_boiler,False,1.5,51,150,15.0,False,35.0,False,3,7,https://espressodelta.com/skus/delonghi-stilosa/
+wacaco-picopresso,Wacaco,Picopresso,129.9,budget,manual_lever,False,1.0,51,,,False,,True,2,2,https://espressodelta.com/skus/wacaco-picopresso/
+casabrews-cm5418,CASABREWS,CM5418,139.99,budget,thermoblock,False,0.75,51,,15.0,False,35.0,True,2,4,https://espressodelta.com/skus/casabrews-cm5418/
+delonghi-dedica,De'Longhi,Dedica EC685,249.95,budget,thermoblock,False,0.67,51,,15.0,False,20.0,True,3,8,https://espressodelta.com/skus/delonghi-dedica/
+hibrew-h10a,HiBREW,H10A,299.0,budget,thermoblock,True,0.75,58,,10.0,False,15.0,True,2,11,https://espressodelta.com/skus/hibrew-h10a/
+breville-bambino,Breville,Bambino,299.95,budget,thermocoil,True,0.05,54,,9.0,False,3.0,True,3,8,https://espressodelta.com/skus/breville-bambino/
+flair-pro-2,Flair,Pro 2,325.0,budget,manual_lever,False,3.0,46,,,False,,True,3,7,https://espressodelta.com/skus/flair-pro-2/
+cafelat-robot,Cafelat,Robot,425.0,budget,manual_lever,False,1.0,58,,,False,,True,3,7,https://espressodelta.com/skus/cafelat-robot/
+gaggia-classic-pro-evo,Gaggia,Classic Pro Evo,449.0,budget,single_boiler,False,5.0,58,140,9.0,False,45.0,False,2,4,https://espressodelta.com/skus/gaggia-classic-pro-evo/
+gaggia-classic-e24,Gaggia,Classic E24,499.0,budget,single_boiler,False,6.0,58,140,9.0,False,45.0,False,2,10,https://espressodelta.com/skus/gaggia-classic-e24/
+turin-legato-v2,Turin,Legato V2,499.0,budget,single_boiler,True,4.0,58,550,9.0,True,10.0,True,2,12,https://espressodelta.com/skus/turin-legato-v2/
+breville-bambino-plus,Breville,Bambino Plus,499.95,budget,thermocoil,True,0.05,54,,9.0,False,3.0,True,3,12,https://espressodelta.com/skus/breville-bambino-plus/
+delonghi-magnifica-start,De'Longhi,Magnifica Start,499.95,budget,super_automatic,False,0.75,,,15.0,False,15.0,True,2,4,https://espressodelta.com/skus/delonghi-magnifica-start/
+ninja-luxe-cafe,Ninja,Luxe Cafe Premier,499.99,budget,thermoblock,True,0.5,53,,9.0,False,10.0,True,2,5,https://espressodelta.com/skus/ninja-luxe-cafe/
+flair-58,Flair,58,599.0,prosumer_entry,manual_lever,False,5.0,58,,,False,,True,2,5,https://espressodelta.com/skus/flair-58/
+breville-infuser,Breville,Infuser,599.95,prosumer_entry,thermocoil,True,1.0,54,,9.0,False,15.0,True,2,3,https://espressodelta.com/skus/breville-infuser/
+delonghi-magnifica-evo,De'Longhi,Magnifica Evo,649.95,prosumer_entry,super_automatic,False,0.75,,,15.0,False,15.0,True,2,4,https://espressodelta.com/skus/delonghi-magnifica-evo/
+philips-3200-lattego,Philips,3200 Series LatteGo,649.99,prosumer_entry,super_automatic,False,1.0,,,15.0,False,15.0,True,2,4,https://espressodelta.com/skus/philips-3200-lattego/
+flair-58-plus-2,Flair,58 Plus 2,695.0,prosumer_entry,manual_lever,False,5.0,58,,,False,,True,2,6,https://espressodelta.com/skus/flair-58-plus-2/
+breville-barista-express,Breville,Barista Express,699.95,prosumer_entry,thermocoil,True,1.0,54,,9.0,False,15.0,True,2,6,https://espressodelta.com/skus/breville-barista-express/
+delonghi-la-specialista-arte,De'Longhi,La Specialista Arte,699.95,prosumer_entry,thermoblock,True,0.75,51,,15.0,False,35.0,True,2,6,https://espressodelta.com/skus/delonghi-la-specialista-arte/
+breville-barista-express-impress,Breville,Barista Express Impress,799.95,prosumer_entry,thermocoil,True,1.0,54,,9.0,False,15.0,True,3,10,https://espressodelta.com/skus/breville-barista-express-impress/
+breville-barista-pro,Breville,Barista Pro,849.95,prosumer_entry,thermocoil,True,0.05,54,,9.0,False,5.0,True,2,8,https://espressodelta.com/skus/breville-barista-pro/
+rancilio-silvia,Rancilio,Silvia V6,895.0,prosumer_entry,single_boiler,False,15.0,58,300,9.0,False,60.0,False,2,6,https://espressodelta.com/skus/rancilio-silvia/
+philips-5400-lattego,Philips,5400 Series LatteGo,899.99,prosumer_entry,super_automatic,False,1.0,,,15.0,False,15.0,True,2,5,https://espressodelta.com/skus/philips-5400-lattego/
+delonghi-magnifica-plus,De'Longhi,Magnifica Plus,999.95,prosumer_entry,super_automatic,True,0.75,,,15.0,False,12.0,True,2,4,https://espressodelta.com/skus/delonghi-magnifica-plus/
+profitec-go,Profitec,Go,1059.0,prosumer_entry,single_boiler,True,6.5,58,400,9.5,True,50.0,False,5,27,https://espressodelta.com/skus/profitec-go/
+la-pavoni-europiccola,La Pavoni,Europiccola,1099.0,prosumer_entry,manual_lever,False,8.0,51,800,,False,0.0,True,2,9,https://espressodelta.com/skus/la-pavoni-europiccola/
+lelit-victoria,Lelit,Victoria,1099.0,prosumer_entry,single_boiler,True,5.0,58,300,9.5,False,45.0,True,2,11,https://espressodelta.com/skus/lelit-victoria/
+quick-mill-pop-up,Quick Mill,Pop Up,1195.0,prosumer_entry,single_boiler,True,6.0,58,450,9.0,True,40.0,True,2,7,https://espressodelta.com/skus/quick-mill-pop-up/
+delonghi-dinamica-plus,De'Longhi,Dinamica Plus,1299.95,mid_range,super_automatic,True,0.75,,,15.0,False,12.0,True,2,5,https://espressodelta.com/skus/delonghi-dinamica-plus/
+odyssey-argos,Odyssey,Argos,1350.0,mid_range,manual_lever,True,7.0,58,600,,False,30.0,True,2,5,https://espressodelta.com/skus/odyssey-argos/
+fellow-series-1,Fellow,Espresso Series 1,1495.0,mid_range,single_boiler,True,2.0,58,120,9.0,False,5.0,True,2,8,https://espressodelta.com/skus/fellow-series-1/
+breville-barista-touch-impress,Breville,Barista Touch Impress,1499.95,mid_range,thermocoil,True,0.05,54,,9.0,False,3.0,True,3,11,https://espressodelta.com/skus/breville-barista-touch-impress/
+delonghi-rivelia,De'Longhi,Rivelia,1499.95,mid_range,super_automatic,True,0.75,,,15.0,False,10.0,True,2,5,https://espressodelta.com/skus/delonghi-rivelia/
+lelit-mara-x,Lelit,Mara X V2,1699.0,mid_range,heat_exchanger,True,24.0,58,1800,9.5,False,0.0,True,2,11,https://espressodelta.com/skus/lelit-mara-x/
+breville-dual-boiler,Breville,Dual Boiler,1699.95,mid_range,dual_boiler,True,5.0,58,300,9.0,False,0.0,True,2,9,https://espressodelta.com/skus/breville-dual-boiler/
+ascaso-steel-duo-pid,Ascaso,Steel Duo PID,1795.0,mid_range,thermoblock,True,3.0,58,,9.0,True,5.0,True,2,13,https://espressodelta.com/skus/ascaso-steel-duo-pid/
+lelit-elizabeth,Lelit,Elizabeth,1799.0,mid_range,dual_boiler,True,10.0,58,300,9.5,False,0.0,True,2,5,https://espressodelta.com/skus/lelit-elizabeth/
+delonghi-eletta-explore,De'Longhi,Eletta Explore,1799.95,mid_range,super_automatic,True,0.75,,,15.0,False,10.0,True,2,5,https://espressodelta.com/skus/delonghi-eletta-explore/
+rocket-appartamento,Rocket,Appartamento,1850.0,mid_range,heat_exchanger,False,20.0,58,1800,9.0,False,0.0,True,2,7,https://espressodelta.com/skus/rocket-appartamento/
+rancilio-silvia-pro-x,Rancilio,Silvia Pro X,1970.0,mid_range,dual_boiler,True,10.0,58,300,9.0,False,0.0,True,2,7,https://espressodelta.com/skus/rancilio-silvia-pro-x/
+rocket-appartamento-tca,Rocket,Appartamento TCA,1995.0,mid_range,heat_exchanger,True,18.0,58,1800,9.0,False,0.0,True,2,10,https://espressodelta.com/skus/rocket-appartamento-tca/
+meraki-espresso,Meraki,Espresso Machine,1999.0,mid_range,dual_boiler,True,3.5,58,350,9.0,False,0.0,True,3,10,https://espressodelta.com/skus/meraki-espresso/
+breville-oracle-jet,Breville,Oracle Jet,1999.95,mid_range,thermocoil,True,0.05,58,,9.0,False,3.0,True,3,9,https://espressodelta.com/skus/breville-oracle-jet/
+kitchenaid-kf8,KitchenAid,KF8,1999.99,mid_range,super_automatic,True,0.75,,,15.0,False,10.0,True,2,4,https://espressodelta.com/skus/kitchenaid-kf8/
+jura-e8,Jura,E8,2499.0,flagship,super_automatic,True,0.75,,,15.0,False,10.0,True,2,4,https://espressodelta.com/skus/jura-e8/
+profitec-pro-600,Profitec,Pro 600,2499.0,flagship,dual_boiler,True,18.0,58,750,9.5,True,0.0,True,2,5,https://espressodelta.com/skus/profitec-pro-600/
+lelit-bianca-v3,Lelit,Bianca V3,2999.0,flagship,dual_boiler,True,18.0,58,800,9.0,False,0.0,True,2,7,https://espressodelta.com/skus/lelit-bianca-v3/
+ecm-synchronika,ECM,Synchronika,3249.0,flagship,dual_boiler,True,20.0,58,750,9.0,False,0.0,True,2,5,https://espressodelta.com/skus/ecm-synchronika/
+decent-de1pro,Decent,DE1Pro,3699.0,flagship,thermocoil,True,3.0,58,,,False,5.0,True,2,4,https://espressodelta.com/skus/decent-de1pro/
+la-marzocco-linea-micra,La Marzocco,Linea Micra,3900.0,flagship,dual_boiler,True,5.0,58,250,9.0,False,0.0,True,2,4,https://espressodelta.com/skus/la-marzocco-linea-micra/
+la-marzocco-linea-mini-r,La Marzocco,Linea Mini R,5900.0,flagship,dual_boiler,True,10.0,58,170,9.0,True,0.0,True,2,6,https://espressodelta.com/skus/la-marzocco-linea-mini-r/

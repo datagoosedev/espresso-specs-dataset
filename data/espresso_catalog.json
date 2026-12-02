@@ -1,0 +1,4776 @@
+{
+  "source": "https://espressodelta.com/",
+  "methodology": "https://espressodelta.com/methodology/",
+  "license": "CC-BY-4.0",
+  "sku_count": 88,
+  "machine_count": 53,
+  "grinder_count": 35,
+  "total_citations": 709,
+  "skus": [
+    {
+      "sku_id": "kingrinder-k6",
+      "entity_class": "coffee_grinder",
+      "brand": "KINGrinder",
+      "model": "K6",
+      "price_usd": 99.0,
+      "price_tier": "budget",
+      "summary": "Value-benchmark 48mm heptagonal manual grinder with an external 60-click dial (16 microns/click) for both espresso and filter.",
+      "specs": {
+        "burr_size_mm": 48,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": null,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Travelers, Picopresso/Flair owners, and budget beginners matching electric $400+ cup quality",
+        "skip_if": "Skip if grinding 18g of dense light-roast beans by hand every morning feels tiresome.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Manual single-dose crank"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Manual portable espresso & brew"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Whisper-quiet & portable"
+          }
+        ]
+      },
+      "pros": [
+        "External numbered top ring with 16-micron clicks dials espresso cleanly under $100",
+        "48mm heptagonal stainless burrs grind fast with sweet filter-friendly clarity"
+      ],
+      "cons": [
+        "Threaded aluminum catch cup lacks the speed of magnetic quick-release bases",
+        "Manual crank effort on very light-roast 18g espresso doses takes real arm torque"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/kingrinder-k6/"
+    },
+    {
+      "sku_id": "fellow-opus",
+      "entity_class": "coffee_grinder",
+      "brand": "Fellow",
+      "model": "Opus",
+      "price_usd": 195.0,
+      "price_tier": "budget",
+      "summary": "Budget 40mm conical burr single-dose grinder with inner micro-ring and anti-static ionizer.",
+      "specs": {
+        "burr_size_mm": 40,
+        "burr_geometry": "conical",
+        "retention": 0.2,
+        "retention_g": 0.2,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.2,
+        "rpm": 350,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Drinkers who love rich milk-friendly espresso body with forgiving puck prep",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.2g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Classic forgiving conical espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Sub-$200 all-purpose grinder genuinely capable of 9-bar espresso",
+        "High-torque 350 RPM motor with ionizer keeps static mess low"
+      ],
+      "cons": [
+        "Inner micro-adjustment ring math is awkward when switching brew methods",
+        "Plastic outer housing and catch cup feel entry-level"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/fellow-opus/"
+    },
+    {
+      "sku_id": "1zpresso-j-ultra",
+      "entity_class": "coffee_grinder",
+      "brand": "1Zpresso",
+      "model": "J-Ultra",
+      "price_usd": 199.0,
+      "price_tier": "budget",
+      "summary": "Espresso-specialized 48mm titanium-coated manual grinder featuring 8-micron external adjustment steps and magnetic catch cup.",
+      "specs": {
+        "burr_size_mm": 48,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": null,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Travelers, Picopresso/Flair owners, and budget beginners matching electric $400+ cup quality",
+        "skip_if": "Skip if grinding 18g of dense light-roast beans by hand every morning feels tiresome.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Manual single-dose crank"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Manual portable espresso & brew"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Whisper-quiet & portable"
+          }
+        ]
+      },
+      "pros": [
+        "Tiny 8-micron resolution per click gives stepless-like precision for 9-bar espresso",
+        "Quick-release magnetic cup, tool-free disassembly, and bundled hardshell case"
+      ],
+      "cons": [
+        "Dedicated espresso burr geometry yields more fines than K-series pour-over grinders",
+        "Heavier metal body and silicone grip feel bulky for small travel kits"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/1zpresso-j-ultra/"
+    },
+    {
+      "sku_id": "baratza-encore-esp",
+      "entity_class": "coffee_grinder",
+      "brand": "Baratza",
+      "model": "Encore ESP",
+      "price_usd": 199.95,
+      "price_tier": "budget",
+      "summary": "Espresso-focused upgrade to the Encore with 40mm M2 conical burrs and fine-resolution espresso steps.",
+      "specs": {
+        "burr_size_mm": 40,
+        "burr_geometry": "conical",
+        "retention": 0.5,
+        "retention_g": 0.5,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.5,
+        "rpm": 550,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Beginners and timed-hopper households upgrading beyond blade or built-in grinders",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper timed dosing (~0.5g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Classic forgiving conical espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Hopper countertop"
+          }
+        ]
+      },
+      "pros": [
+        "20 high-resolution espresso steps (settings 1-20) plus 20 filter steps",
+        "Includes both dosing cup for 54/58mm portafilters and standard hopper"
+      ],
+      "cons": [
+        "Hopper-fed stock workflow retains ~0.5g without single-dose bellows",
+        "Loud plastic gearbox sound during grinding"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/baratza-encore-esp/"
+    },
+    {
+      "sku_id": "breville-smart-grinder-pro",
+      "entity_class": "coffee_grinder",
+      "brand": "Breville",
+      "model": "Smart Grinder Pro",
+      "price_usd": 199.95,
+      "price_tier": "budget",
+      "summary": "Entry electric conical grinder pairing a backlit LCD 0.2-second timer, 60 external settings, and dual portafilter cradles.",
+      "specs": {
+        "burr_size_mm": 40,
+        "burr_geometry": "conical",
+        "retention": 1.5,
+        "retention_g": 1.5,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 1.5,
+        "rpm": 450,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Beginners and timed-hopper households upgrading beyond blade or built-in grinders",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper timed dosing (~1.5g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Classic forgiving conical espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Hopper countertop"
+          }
+        ]
+      },
+      "pros": [
+        "Hands-free 54mm/58mm portafilter cradles and readable digital timed dosing under $200",
+        "Adjustable internal upper burr unlocks finer range without tools"
+      ],
+      "cons": [
+        "Timed plastic chute retains ~1.5g and exhibits more clumping than modern single-dosers",
+        "Large step increments struggle with dense specialty light roasts"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/breville-smart-grinder-pro/"
+    },
+    {
+      "sku_id": "turin-df54",
+      "entity_class": "coffee_grinder",
+      "brand": "Turin",
+      "model": "DF54",
+      "price_usd": 229.0,
+      "price_tier": "budget",
+      "summary": "Compact 54mm flat-burr single-dose grinder with stepless dial, plasma ionizer, and silicone bellows.",
+      "specs": {
+        "burr_size_mm": 54,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.4,
+        "rpm": 1400,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Home espresso bars balancing clean flat-burr separation with compact everyday usability",
+        "skip_if": "Skip if you want drop-in 64mm aftermarket burr swaps down the road.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Balanced modern & classic espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "True stepless 54mm flat-burr espresso performance at a budget price",
+        "Built-in plasma generator and silicone bellows yield near-zero retention"
+      ],
+      "cons": [
+        "Fewer third-party 54mm burr upgrade options than 64mm platforms",
+        "Plastic dosing cup and slow feed rate on dense light roasts"
+      ],
+      "video_count": 2,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/turin-df54/"
+    },
+    {
+      "sku_id": "varia-vs3",
+      "entity_class": "coffee_grinder",
+      "brand": "Varia",
+      "model": "VS3",
+      "price_usd": 299.0,
+      "price_tier": "budget",
+      "summary": "CNC-machined 38mm stepless conical single-dose grinder with magnetic dosing cup and silicone bellows.",
+      "specs": {
+        "burr_size_mm": 38,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.4,
+        "rpm": 170,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Drinkers who love rich milk-friendly espresso body with forgiving puck prep",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Classic forgiving conical espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Solid CNC aluminum build with stepless collar and 0.1g bellows retention",
+        "Low-RPM 38mm conical burrs produce sweet, syrupy espresso shots"
+      ],
+      "cons": [
+        "Slow grind time (~30s for 18g) compared to 64mm flat-burr grinders",
+        "Gen 1 dial drift issues required Gen 2 spring/gearbox revisions"
+      ],
+      "video_count": 2,
+      "citation_count": 13,
+      "canonical_url": "https://espressodelta.com/skus/varia-vs3/"
+    },
+    {
+      "sku_id": "baratza-encore-esp-pro",
+      "entity_class": "coffee_grinder",
+      "brand": "Baratza",
+      "model": "Encore ESP Pro",
+      "price_usd": 299.95,
+      "price_tier": "budget",
+      "summary": "Stepless digital upgrade to the Encore ESP pairing 40mm M2 burrs, single-dose or hopper lids, anti-static ionizer, and timer.",
+      "specs": {
+        "burr_size_mm": 40,
+        "burr_geometry": "conical",
+        "retention": 0.4,
+        "retention_g": 0.4,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.4,
+        "rpm": 550,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Beginners and timed-hopper households upgrading beyond blade or built-in grinders",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper timed dosing (~0.4g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Classic forgiving conical espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Hopper countertop"
+          }
+        ]
+      },
+      "pros": [
+        "True stepless micro-adjustment dial and digital OLED display for timed or single dosing",
+        "Active anti-static ionizer, 58mm portafilter fork, and Baratza right-to-repair parts"
+      ],
+      "cons": [
+        "Geared DC drive remains noticeably loud compared with brushless flat-burr rivals",
+        "Conical 40mm burrs deliver traditional chocolate body rather than light-roast clarity"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/baratza-encore-esp-pro/"
+    },
+    {
+      "sku_id": "comandante-c40-mk4",
+      "entity_class": "coffee_grinder",
+      "brand": "Comandante",
+      "model": "C40 MK4",
+      "price_usd": 325.0,
+      "price_tier": "budget",
+      "summary": "German-made benchmark manual grinder using Nitro Blade high-nitrogen conical burrs with dual bearings and polymer catch jars.",
+      "specs": {
+        "burr_size_mm": 39,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": null,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Travelers, Picopresso/Flair owners, and budget beginners matching electric $400+ cup quality",
+        "skip_if": "Skip if grinding 18g of dense light-roast beans by hand every morning feels tiresome.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Manual single-dose crank"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Manual portable espresso & brew"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Whisper-quiet & portable"
+          }
+        ]
+      },
+      "pros": [
+        "Renowned Nitro Blade burr longevity and clean sweet cup clarity across brew methods",
+        "Includes both clear glass and unbreakable polymer catch jars for daily travel"
+      ],
+      "cons": [
+        "Standard 30-micron click steps are wide for dialing espresso unless adding Red Clix",
+        "Blind bottom click adjustment lacks an external dial readout and grinds slower than 48mm rivals"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/comandante-c40-mk4/"
+    },
+    {
+      "sku_id": "fellow-ode-gen-2",
+      "entity_class": "coffee_grinder",
+      "brand": "Fellow",
+      "model": "Ode Gen 2",
+      "price_usd": 345.0,
+      "price_tier": "budget",
+      "summary": "Filter-only 64mm flat-burr single-dose grinder with PID motor, ionizer, and magnetic catch cup.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": 1400,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": false
+      },
+      "workflow_insights": {
+        "best_for": "Filter coffee brewers seeking clean sweet clarity without paying for espresso steps",
+        "skip_if": "Skip completely if you ever plan to pull pressurized-free 9-bar espresso shots.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Coarse stepped brew"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Pour-over, batch brew & immersion"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Outstanding 64mm Gen 2 brew burrs tailored for clean pour-over and drip",
+        "Anti-static ionizer and spring-loaded knocker keep retention around 0.1g"
+      ],
+      "cons": [
+        "Filter-coffee only: does not grind fine enough for pressurized 9-bar espresso",
+        "31-step dial lacks stepless micro-adjustment"
+      ],
+      "video_count": 2,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/fellow-ode-gen-2/"
+    },
+    {
+      "sku_id": "option-o-lagom-mini",
+      "entity_class": "coffee_grinder",
+      "brand": "Option-O",
+      "model": "Lagom Mini",
+      "price_usd": 375.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Compact 48mm stepless conical single-dose grinder engineered for low retention and quiet operation.",
+      "specs": {
+        "burr_size_mm": 48,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": 140,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Drinkers who love rich milk-friendly espresso body with forgiving puck prep",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Syrupy medium-dark texture"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Tiny footprint with 48mm Moonshine burrs excelling at clarity and low retention",
+        "Whisper-quiet motor and clean RDT-assisted workflow without bellows"
+      ],
+      "cons": [
+        "Not intended for high-volume back-to-back espresso pulls (duty cycle limit)",
+        "External power brick and slow grind speed for light-roast espresso"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/option-o-lagom-mini/"
+    },
+    {
+      "sku_id": "turin-df64-gen-2",
+      "entity_class": "coffee_grinder",
+      "brand": "Turin",
+      "model": "DF64 Gen 2",
+      "price_usd": 399.0,
+      "price_tier": "prosumer_entry",
+      "summary": "64mm flat-burr single-dose grinder adding a plasma generator, anti-popcorn disc, and stepless collar.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.4,
+        "rpm": 1400,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Open 64mm flat-burr ecosystem supports SSP and DLC burr upgrades",
+        "Gen 2 plasma ionizer and wave-spring collar solve static and clump issues"
+      ],
+      "cons": [
+        "1400 RPM fixed motor is relatively loud under light-roast load",
+        "Still requires bellows puffing to achieve <0.1g retention"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/turin-df64-gen-2/"
+    },
+    {
+      "sku_id": "baratza-sette-270",
+      "entity_class": "coffee_grinder",
+      "brand": "Baratza",
+      "model": "Sette 270",
+      "price_usd": 399.95,
+      "price_tier": "prosumer_entry",
+      "summary": "Fast hopper-fed 40mm conical espresso grinder with 30 macro steps and stepless micro collar.",
+      "specs": {
+        "burr_size_mm": 40,
+        "burr_geometry": "conical",
+        "retention": 0.6,
+        "retention_g": 0.6,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.6,
+        "rpm": 550,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Beginners and timed-hopper households upgrading beyond blade or built-in grinders",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper timed dosing (~0.6g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Classic forgiving conical espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Hopper countertop"
+          }
+        ]
+      },
+      "pros": [
+        "Direct drop-through burr path delivers ~4g/s speed and minimal retention",
+        "Stepless A-I micro ring provides ultra-fine espresso dialing precision"
+      ],
+      "cons": [
+        "Very loud planetary gearbox compared to low-RPM single-dosers",
+        "Plastic transmission durability requires long-term maintenance"
+      ],
+      "video_count": 2,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/baratza-sette-270/"
+    },
+    {
+      "sku_id": "eureka-mignon-zero",
+      "entity_class": "coffee_grinder",
+      "brand": "Eureka",
+      "model": "Mignon Zero",
+      "price_usd": 449.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Italian 55mm flat-burr single-dose grinder with silent sound dampening, stepless dial, and bellows.",
+      "specs": {
+        "burr_size_mm": 55,
+        "burr_geometry": "flat",
+        "retention": 0.2,
+        "retention_g": 0.2,
+        "retention_with_bellows_g": 0.2,
+        "retention_without_bellows_g": 0.7,
+        "rpm": 1350,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Home espresso bars balancing clean flat-burr separation with compact everyday usability",
+        "skip_if": "Skip if you want drop-in 64mm aftermarket burr swaps down the road.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.2g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Balanced modern & classic espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Whisper-quiet 55mm flat-burr Italian chassis with silicone bellows kit",
+        "Stepless bottom-burr micrometric dial holds zero point cleanly"
+      ],
+      "cons": [
+        "Small adjustment knob makes jumping between espresso and filter tedious",
+        "Requires bellows pumps to clear ~0.5g retained behind the declumper"
+      ],
+      "video_count": 2,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/eureka-mignon-zero/"
+    },
+    {
+      "sku_id": "turin-cf64v",
+      "entity_class": "coffee_grinder",
+      "brand": "Turin",
+      "model": "CF64V",
+      "price_usd": 449.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Vertical-burr 64mm variable-RPM single-dose grinder with auger pre-breaker, ionizer, and knocker.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.3,
+        "rpm": {
+          "min": 800,
+          "max": 1800
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "Vertically mounted 64mm flat burrs with auger pre-feed and 800-1800 RPM control",
+        "Stepless dial, ionizer, knocker, and bellows deliver <0.1g retention"
+      ],
+      "cons": [
+        "Chute knocker and bellows add extra steps to each dose workflow",
+        "Audible motor pitch shifts noticeably at higher RPM settings"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/turin-cf64v/"
+    },
+    {
+      "sku_id": "eureka-mignon-silenzio",
+      "entity_class": "coffee_grinder",
+      "brand": "Eureka",
+      "model": "Mignon Silenzio",
+      "price_usd": 479.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Sound-dampened Italian 55mm flat-burr grinder featuring stepless micrometer adjustment and an analog side-mounted timer.",
+      "specs": {
+        "burr_size_mm": 55,
+        "burr_geometry": "flat",
+        "retention": 1.4,
+        "retention_g": 1.4,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 1.4,
+        "rpm": 1350,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Home espresso bars balancing clean flat-burr separation with compact everyday usability",
+        "skip_if": "Skip if you want drop-in 64mm aftermarket burr swaps down the road.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper timed dosing (~1.4g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Balanced modern & classic espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Sound-insulated"
+          }
+        ]
+      },
+      "pros": [
+        "Silent Technology metal housing keeps early-morning kitchen noise remarkably quiet",
+        "Bottom-burr stepless tuning preserves alignment cleanly across repeated cleanings"
+      ],
+      "cons": [
+        "Small analog side timer knob and tiny factory dial lack repeatable digital feedback",
+        "Chute retains ~1.4g without adding a third-party bellows kit"
+      ],
+      "video_count": 2,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/eureka-mignon-silenzio/"
+    },
+    {
+      "sku_id": "option-o-lagom-casa",
+      "entity_class": "coffee_grinder",
+      "brand": "Option-O",
+      "model": "Lagom Casa",
+      "price_usd": 525.0,
+      "price_tier": "prosumer_entry",
+      "summary": "65mm conical single-dose grinder combining low-RPM sweetness, magnetic catch cup, and click-knocker.",
+      "specs": {
+        "burr_size_mm": 65,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": 140,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Drinkers who love rich milk-friendly espresso body with forgiving puck prep",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Syrupy medium-dark texture"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Custom 65mm conical burrs balance espresso body with high filter clarity",
+        "Auto-stop sensor and integrated knocker eliminate bellows clutter"
+      ],
+      "cons": [
+        "Slow grind time (~25-35s) and domestic duty-cycle limit for back-to-back pulls",
+        "Fine-to-coarse dial transitions span multiple rotations"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/option-o-lagom-casa/"
+    },
+    {
+      "sku_id": "turin-df64v",
+      "entity_class": "coffee_grinder",
+      "brand": "Turin",
+      "model": "DF64V",
+      "price_usd": 589.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Brushless variable-RPM 64mm flat-burr single-dose grinder with magnetic chute and stepless dial.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.3,
+        "rpm": {
+          "min": 600,
+          "max": 1800
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "600-1800 RPM brushless DC motor unlocks variable-speed 64mm SSP profiling",
+        "Tool-free magnetic exit chute and sleek machined aluminum chassis"
+      ],
+      "cons": [
+        "Can stall on ultra-light roasts below 800 RPM if hot-started without feed control",
+        "Requires bellows puffing and RDT for lowest static and retention"
+      ],
+      "video_count": 2,
+      "citation_count": 13,
+      "canonical_url": "https://espressodelta.com/skus/turin-df64v/"
+    },
+    {
+      "sku_id": "mahlkonig-x54",
+      "entity_class": "coffee_grinder",
+      "brand": "Mahlkonig",
+      "model": "X54",
+      "price_usd": 599.0,
+      "price_tier": "prosumer_entry",
+      "summary": "All-purpose German hopper grinder pairing 54mm special steel burrs, 4 digital presets, and quiet low-vibration operation.",
+      "specs": {
+        "burr_size_mm": 54,
+        "burr_geometry": "flat",
+        "retention": 1.6,
+        "retention_g": 1.6,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 1.6,
+        "rpm": 1050,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Home espresso bars balancing clean flat-burr separation with compact everyday usability",
+        "skip_if": "Skip if you want drop-in 64mm aftermarket burr swaps down the road.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper timed dosing (~1.6g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Balanced modern & classic espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Sound-insulated"
+          }
+        ]
+      },
+      "pros": [
+        "Four programmable 0.1-second digital presets plus swappable magnetic fork and catch cup",
+        "Built like a compact cafe grinder with ~70 dB noise floor and German steel burrs"
+      ],
+      "cons": [
+        "~1.6g chute retention requires purging 2 to 3 grams when switching beans or coarse-to-fine",
+        "Stepless side dial needs careful purging while turning finer to protect the collar"
+      ],
+      "video_count": 2,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/mahlkonig-x54/"
+    },
+    {
+      "sku_id": "timemore-sculptor-064s",
+      "entity_class": "coffee_grinder",
+      "brand": "Timemore",
+      "model": "Sculptor 064S",
+      "price_usd": 599.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Compact 64mm variable-RPM flat-burr single-dose grinder with patented rotary chute knocker.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": {
+          "min": 800,
+          "max": 1200
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "800-1200 RPM brushless motor with quiet operation and bellows-free rotary knocker",
+        "Stepless front dial and compact aluminum body fit under low cabinets"
+      ],
+      "cons": [
+        "Small bean hopper requires careful pouring for doses above 25g",
+        "Disassembling the front dial for burr swaps requires patience"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/timemore-sculptor-064s/"
+    },
+    {
+      "sku_id": "niche-zero",
+      "entity_class": "coffee_grinder",
+      "brand": "Niche",
+      "model": "Zero",
+      "price_usd": 630.0,
+      "price_tier": "prosumer_entry",
+      "summary": "63mm Mazzer Kony conical single-dose grinder prized for ultra-low retention and classic espresso texture.",
+      "specs": {
+        "burr_size_mm": 63,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": 330,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Drinkers who love rich milk-friendly espresso body with forgiving puck prep",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Syrupy medium-dark texture"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Near-zero retention without bellows and effortless stepless dialing",
+        "330 RPM 63mm Mazzer conical burrs excel at rich, chocolatey medium-dark espresso"
+      ],
+      "cons": [
+        "Higher fines distribution yields less clarity on ultra-light filter roasts",
+        "Fixed 330 RPM motor with UK direct-only ordering"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/niche-zero/"
+    },
+    {
+      "sku_id": "eureka-mignon-specialita",
+      "entity_class": "coffee_grinder",
+      "brand": "Eureka",
+      "model": "Mignon Specialita",
+      "price_usd": 679.0,
+      "price_tier": "mid_range",
+      "summary": "Hopper-fed 55mm flat-burr espresso grinder featuring dual programmable digital timers and silent tech.",
+      "specs": {
+        "burr_size_mm": 55,
+        "burr_geometry": "flat",
+        "retention": 1.2,
+        "retention_g": 1.2,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 1.2,
+        "rpm": 1350,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Home espresso bars balancing clean flat-burr separation with compact everyday usability",
+        "skip_if": "Skip if you want drop-in 64mm aftermarket burr swaps down the road.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper timed dosing (~1.2g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Balanced modern & classic espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Hopper countertop"
+          }
+        ]
+      },
+      "pros": [
+        "Accurate 0.1s dual digital dose timers with hands-free portafilter fork",
+        "Very quiet 55mm flat-burr operation built for daily hopper workflows"
+      ],
+      "cons": [
+        "Stock hopper setup retains ~1.2g, making frequent bean swaps inconvenient",
+        "Small stepless dial lacks a clear zero-point marker for brew-method changes"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/eureka-mignon-specialita/"
+    },
+    {
+      "sku_id": "turin-df83",
+      "entity_class": "coffee_grinder",
+      "brand": "Turin",
+      "model": "DF83 V2",
+      "price_usd": 699.0,
+      "price_tier": "mid_range",
+      "summary": "Fast 83mm flat-burr single-dose grinder offering large-burr speed and stepless adjustment under $700.",
+      "specs": {
+        "burr_size_mm": 83,
+        "burr_geometry": "flat",
+        "retention": 0.2,
+        "retention_g": 0.2,
+        "retention_with_bellows_g": 0.2,
+        "retention_without_bellows_g": 0.6,
+        "rpm": 1400,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.2g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "83mm flat burrs grind an 18g espresso dose in ~4\u20135 seconds",
+        "V2 adds plasma ionizer and metal declumper for cleaner single-dosing"
+      ],
+      "cons": [
+        "Bellows and RDT remain essential to clear chute retention",
+        "Large footprint and loud 1400 RPM acoustic signature"
+      ],
+      "video_count": 2,
+      "citation_count": 12,
+      "canonical_url": "https://espressodelta.com/skus/turin-df83/"
+    },
+    {
+      "sku_id": "eureka-mignon-libra",
+      "entity_class": "coffee_grinder",
+      "brand": "Eureka",
+      "model": "Mignon Libra",
+      "price_usd": 799.0,
+      "price_tier": "mid_range",
+      "summary": "Compact Italian grind-by-weight espresso grinder weighing directly into the portafilter to ~0.1-0.2g precision via 55mm flat burrs.",
+      "specs": {
+        "burr_size_mm": 55,
+        "burr_geometry": "flat",
+        "retention": 1.2,
+        "retention_g": 1.2,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 1.2,
+        "rpm": 1350,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Home espresso bars balancing clean flat-burr separation with compact everyday usability",
+        "skip_if": "Skip if you want drop-in 64mm aftermarket burr swaps down the road.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper grind-by-weight fork"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Balanced modern & classic espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Fixed hopper (~1.2g chute)"
+          }
+        ]
+      },
+      "pros": [
+        "Built-in load cell eliminates manual bean weighing before every espresso shot",
+        "Bottom-burr stepless adjustment keeps grind zero repeatable after hopper cleanings"
+      ],
+      "cons": [
+        "Sensitive vibration load cell pauses if the portafilter or counter is bumped mid-grind",
+        "Small espresso-focused Mignon dial discourages frequent shifts out to pour-over"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/eureka-mignon-libra/"
+    },
+    {
+      "sku_id": "timemore-sculptor-078s",
+      "entity_class": "coffee_grinder",
+      "brand": "Timemore",
+      "model": "Sculptor 078S",
+      "price_usd": 799.0,
+      "price_tier": "mid_range",
+      "summary": "78mm flat-burr variable-RPM single-dose grinder with magnetic catch cup and rotary chute knocker.",
+      "specs": {
+        "burr_size_mm": 78,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": {
+          "min": 800,
+          "max": 1400
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "800-1400 RPM brushless motor with custom 78mm multipurpose espresso/filter burrs",
+        "Rotary chute knocker keeps retention ~0.1g without needing bellows"
+      ],
+      "cons": [
+        "Proprietary 78mm burr carrier limits aftermarket SSP burr choices",
+        "Stock espresso range requires seasoning and careful pin placement"
+      ],
+      "video_count": 2,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/timemore-sculptor-078s/"
+    },
+    {
+      "sku_id": "turin-df83v",
+      "entity_class": "coffee_grinder",
+      "brand": "Turin",
+      "model": "DF83V",
+      "price_usd": 849.0,
+      "price_tier": "mid_range",
+      "summary": "Vertical 83mm flat-burr variable-RPM grinder with auger pre-feeder, magnetic chute, and bellows.",
+      "specs": {
+        "burr_size_mm": 83,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.4,
+        "rpm": {
+          "min": 300,
+          "max": 1600
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "300-1600 RPM brushless motor driving 83mm vertical flat burrs with auger feed",
+        "Tool-free magnetic chamber makes cleaning and SSP 83mm burr swaps fast"
+      ],
+      "cons": [
+        "Can stall below 500 RPM on dense light-roast beans if fed too quickly",
+        "Requires bellows puffing to fully evacuate the exit chute"
+      ],
+      "video_count": 2,
+      "citation_count": 14,
+      "canonical_url": "https://espressodelta.com/skus/turin-df83v/"
+    },
+    {
+      "sku_id": "varia-vs6",
+      "entity_class": "coffee_grinder",
+      "brand": "Varia",
+      "model": "VS6",
+      "price_usd": 850.0,
+      "price_tier": "mid_range",
+      "summary": "Modular single-dose grinder supporting interchangeable 58mm flat and 63mm conical burrs, 500-1600 RPM speed control, and ionizer.",
+      "specs": {
+        "burr_size_mm": 58,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.2,
+        "rpm": {
+          "min": 500,
+          "max": 1600
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Home espresso bars balancing clean flat-burr separation with compact everyday usability",
+        "skip_if": "Skip if you want drop-in 64mm aftermarket burr swaps down the road.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Balanced modern & classic espresso"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "Unique modular chamber accepts both 58mm flat and 63mm conical quick-swap burrs",
+        "High-torque 300W brushless drive with 500-1600 RPM dial, active ionizer, and knocker"
+      ],
+      "cons": [
+        "58mm proprietary burr carrier cannot use third-party 64mm SSP flat burr sets",
+        "$950 base price climbs quickly once extra optional burr sets are bundled"
+      ],
+      "video_count": 2,
+      "citation_count": 14,
+      "canonical_url": "https://espressodelta.com/skus/varia-vs6/"
+    },
+    {
+      "sku_id": "mazzer-philos",
+      "entity_class": "coffee_grinder",
+      "brand": "Mazzer",
+      "model": "Philos",
+      "price_usd": 1095.0,
+      "price_tier": "mid_range",
+      "summary": "Commercial-grade 64mm vertical flat-burr single-dose grinder with rear dial and magnetic chute knocker.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": 1400,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Precision Italian machined alignment with auger feed and bellows-free knocker",
+        "200-step (6-micron) detent dial converts to stepless by removing pin"
+      ],
+      "cons": [
+        "Rear-mounted grind dial is awkward in tight side-by-side bar layouts",
+        "Heavy ~27 lb footprint and fixed 1400 RPM motor"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/mazzer-philos/"
+    },
+    {
+      "sku_id": "niche-duo",
+      "entity_class": "coffee_grinder",
+      "brand": "Niche",
+      "model": "Duo",
+      "price_usd": 1195.0,
+      "price_tier": "mid_range",
+      "summary": "83mm Mazzer flat-burr single-dose grinder with swappable burr carriers and low 460 RPM motor.",
+      "specs": {
+        "burr_size_mm": 83,
+        "burr_geometry": "flat",
+        "retention": 0.2,
+        "retention_g": 0.2,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.2,
+        "rpm": 460,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.2g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "83mm Mazzer flat burrs deliver bright clarity while retaining classic Niche ergonomics",
+        "Low 460 RPM motor operates quietly with minimal retention and no bellows"
+      ],
+      "cons": [
+        "Swapping between espresso and filter burr sets still requires tools and re-zeroing",
+        "Lacks variable RPM and costs nearly twice the Niche Zero"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/niche-duo/"
+    },
+    {
+      "sku_id": "fiorenzato-allground-sense",
+      "entity_class": "coffee_grinder",
+      "brand": "Fiorenzato",
+      "model": "AllGround Sense",
+      "price_usd": 1199.0,
+      "price_tier": "mid_range",
+      "summary": "Heavy-duty 64mm Red Speed flat-burr grind-by-weight grinder spanning dedicated Espresso, Moka, and Filter macro ring zones.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 1.0,
+        "retention_g": 1.0,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 1.0,
+        "rpm": 1400,
+        "variable_rpm": false,
+        "single_dose": false,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy households wanting repeatable 64mm flat-burr extraction from a hopper",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Hopper grind-by-weight fork"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Fixed hopper (~1g chute)"
+          }
+        ]
+      },
+      "pros": [
+        "Load-cell portafilter fork weighs accurately across fast 64mm titanium-coated flat burrs",
+        "Snap-off magnetic upper burr ring reveals the grind chamber without losing espresso zero"
+      ],
+      "cons": [
+        "Tall cafe-style footprint and 250g hopper dominate low under-cabinet counters",
+        "Higher $1,195 price sits well above timed 55mm and single-dose 64mm alternatives"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/fiorenzato-allground-sense/"
+    },
+    {
+      "sku_id": "zerno-z1",
+      "entity_class": "coffee_grinder",
+      "brand": "Zerno",
+      "model": "Z1",
+      "price_usd": 1395.0,
+      "price_tier": "flagship",
+      "summary": "Precision CNC-machined 64mm auger-fed single-dose grinder with micrometer dial and blind burr mounting.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": 1000,
+        "variable_rpm": false,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Countertop single-dose"
+          }
+        ]
+      },
+      "pros": [
+        "Tightly machined blind-burr chamber with swappable pre-breaker augers",
+        "Micrometer stepless dial repeats settings reliably across 64mm SSP burrs"
+      ],
+      "cons": [
+        "Fixed 1000 RPM motor without variable-speed adjustment",
+        "Batch-ordered direct-to-consumer lead times"
+      ],
+      "video_count": 2,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/zerno-z1/"
+    },
+    {
+      "sku_id": "option-o-lagom-p64",
+      "entity_class": "coffee_grinder",
+      "brand": "Option-O",
+      "model": "Lagom P64",
+      "price_usd": 1585.0,
+      "price_tier": "flagship",
+      "summary": "Flagship 64mm variable-RPM single-dose grinder with exceptional factory alignment and whisper-quiet drive.",
+      "specs": {
+        "burr_size_mm": 64,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.2,
+        "rpm": {
+          "min": 300,
+          "max": 1600
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "Brushless variable-speed 300-1600 RPM motor with near-silent operation",
+        "Precision 64mm alignment out of the box with magnetic catch cup and RDT/bellows"
+      ],
+      "cons": [
+        "Premium price for a 64mm burr platform compared to 78-83mm rivals",
+        "Optional bellows puffer spoils clean minimalist silhouette if used"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/option-o-lagom-p64/"
+    },
+    {
+      "sku_id": "weber-key",
+      "entity_class": "coffee_grinder",
+      "brand": "Weber",
+      "model": "Key",
+      "price_usd": 1995.0,
+      "price_tier": "flagship",
+      "summary": "83mm Mazzer conical single-dose grinder with low 30-150 RPM gearmotor and magic tumbler.",
+      "specs": {
+        "burr_size_mm": 83,
+        "burr_geometry": "conical",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": {
+          "min": 30,
+          "max": 150
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Drinkers who love rich milk-friendly espresso body with forgiving puck prep",
+        "skip_if": "Skip if ultra-clean Nordic light-roast clarity or hopper-to-filter multi-brew speed is your main priority.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Syrupy medium-dark texture"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "Massive 83mm conical burrs at 30-150 RPM yield rich body and low fines",
+        "Integrated bean wiper and magic tumbler eliminate bellows while keeping <0.1g retention"
+      ],
+      "cons": [
+        "5-micron stepped collar relies on spring detents rather than stepless locking",
+        "Magnetic tumbler workflow requires careful alignment over portafilter"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/weber-key/"
+    },
+    {
+      "sku_id": "kafatek-monolith-flat-max",
+      "entity_class": "coffee_grinder",
+      "brand": "Kafatek",
+      "model": "Monolith Flat MAX",
+      "price_usd": 3600.0,
+      "price_tier": "flagship",
+      "summary": "98mm Shuriken flat-burr single-dose grinder with ultra-rigid CNC housing and variable RPM drive.",
+      "specs": {
+        "burr_size_mm": 98,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": 0.1,
+        "retention_without_bellows_g": 0.2,
+        "rpm": {
+          "min": 200,
+          "max": 400
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": true,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Stepless micro-tuning"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "Bespoke 98mm Shuriken burrs and micron-level factory alignment",
+        "200-400 RPM high-torque variable drive minimizes heat and fines"
+      ],
+      "cons": [
+        "$3,600 price and limited drop-based ordering windows",
+        "Requires bellows puffing for sub-0.1g retention without RDT"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/kafatek-monolith-flat-max/"
+    },
+    {
+      "sku_id": "weber-eg-1",
+      "entity_class": "coffee_grinder",
+      "brand": "Weber",
+      "model": "EG-1",
+      "price_usd": 3750.0,
+      "price_tier": "flagship",
+      "summary": "80mm magnetic-carrier flat-burr single-dose grinder with 300-1500 RPM drive and blind-shaker workflow.",
+      "specs": {
+        "burr_size_mm": 80,
+        "burr_geometry": "flat",
+        "retention": 0.1,
+        "retention_g": 0.1,
+        "retention_with_bellows_g": null,
+        "retention_without_bellows_g": 0.1,
+        "rpm": {
+          "min": 300,
+          "max": 1500
+        },
+        "variable_rpm": true,
+        "single_dose": true,
+        "stepless": false,
+        "espresso_capable": true
+      },
+      "workflow_insights": {
+        "best_for": "Espresso tinkerers chasing bright fruit separation across light and modern medium roasts",
+        "skip_if": "Skip if you strongly prefer thick, traditional chocolate-forward dark-roast texture over flavor separation.",
+        "metrics": [
+          {
+            "label": "Dosing Style",
+            "value": "Zero-hopper single dose (~0.1g)"
+          },
+          {
+            "label": "Dial Adjustment",
+            "value": "Fine espresso clicks"
+          },
+          {
+            "label": "Flavor Profile",
+            "value": "Light to medium clarity & SSP swaps"
+          },
+          {
+            "label": "Acoustics / Setup",
+            "value": "Brushless low-RPM"
+          }
+        ]
+      },
+      "pros": [
+        "Tool-free magnetic 80mm burr carriers swap in seconds without re-aligning",
+        "300-1500 RPM brushless drive and dual wiper system yield ~0.1g retention without bellows"
+      ],
+      "cons": [
+        "5-micron stepped collar is overkill for budget buyers at $3,750",
+        "Requires RDT misting on dry beans to prevent static cling"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/weber-eg-1/"
+    },
+    {
+      "sku_id": "delonghi-stilosa",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Stilosa",
+      "price_usd": 99.95,
+      "price_tier": "budget",
+      "summary": "Entry-level 51mm espresso maker housing a real 150ml stainless steel single boiler under $150.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": false,
+        "heat_up_time_min": 1.5,
+        "portafilter_diameter_mm": 51,
+        "boiler_capacity_ml": 150,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 35.0,
+        "preinfusion_support": false
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you strongly prefer heavy E61 chrome thermal mass and standard 58mm cafe ergonomics.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~1.5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~35s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "51mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Manual temperature surfing / pressurestat"
+          }
+        ]
+      },
+      "pros": [
+        "Genuine 150ml stainless steel boiler outperforms sub-$200 plastic thermoblock appliances",
+        "Sub-$150 pricing makes it a popular entry platform for bottomless 51mm and steam-wand mods"
+      ],
+      "cons": [
+        "Unregulated 15-bar pump and plastic pressurized stock portafilter limit light-roast shots",
+        "No PID, three-way solenoid valve, or pre-infusion stage from the factory"
+      ],
+      "video_count": 3,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-stilosa/"
+    },
+    {
+      "sku_id": "wacaco-picopresso",
+      "entity_class": "espresso_machine",
+      "brand": "Wacaco",
+      "model": "Picopresso",
+      "price_usd": 129.9,
+      "price_tier": "budget",
+      "summary": "Palm-sized portable manual piston brewer using a naked 51mm steel basket to pull true cafe-style 9-bar espresso on the road.",
+      "specs": {
+        "boiler_type": "manual_lever",
+        "pid": false,
+        "heat_up_time_min": 1.0,
+        "portafilter_diameter_mm": 51,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": null,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Travelers and tinkerers chasing real 9-bar espresso shots from a packable manual kit",
+        "skip_if": "Skip if you drink hot milk lattes daily or dislike preheating metal cylinders with a kettle.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "Kettle water + manual preheat"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Brew-only (separate frother needed)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "51mm proprietary lever basket"
+          },
+          {
+            "label": "Workflow",
+            "value": "Manual pressure lever"
+          }
+        ]
+      },
+      "pros": [
+        "Fits inside a jacket pocket yet pulls full 18g unpressurized shots with thick crema",
+        "Includes metal funnel, steel tamper, distribution tool, and protective zip case"
+      ],
+      "cons": [
+        "Requires boiling kettle water and manual hot-water preheating before every shot",
+        "No milk frothing hardware and demands a capable fine espresso hand grinder"
+      ],
+      "video_count": 2,
+      "citation_count": 2,
+      "canonical_url": "https://espressodelta.com/skus/wacaco-picopresso/"
+    },
+    {
+      "sku_id": "casabrews-cm5418",
+      "entity_class": "espresso_machine",
+      "brand": "CASABREWS",
+      "model": "CM5418",
+      "price_usd": 139.99,
+      "price_tier": "budget",
+      "summary": "Ultra-compact stainless entry pump machine featuring an integrated front pressure gauge, thermoblock heater, and manual steam wand.",
+      "specs": {
+        "boiler_type": "thermoblock",
+        "pid": false,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": 51,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 35.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you strongly prefer heavy E61 chrome thermal mass and standard 58mm cafe ergonomics.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~35s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "51mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Manual temperature surfing / pressurestat"
+          }
+        ]
+      },
+      "pros": [
+        "Real-time analog pressure gauge and 45-second thermoblock warm-up under $150",
+        "Slim 5.5-inch width fits studio counters and accepts upgraded 51mm unpressurized baskets"
+      ],
+      "cons": [
+        "15-bar vibration pump runs hot on unpressurized baskets without careful grind dialing",
+        "Light aluminum portafilter and plastic accessories lack thermal mass"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/casabrews-cm5418/"
+    },
+    {
+      "sku_id": "delonghi-dedica",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Dedica EC685",
+      "price_usd": 249.95,
+      "price_tier": "budget",
+      "summary": "Ultra-slim 6-inch thermoblock espresso machine heating in 40 seconds with 3 preset temperatures.",
+      "specs": {
+        "boiler_type": "thermoblock",
+        "pid": false,
+        "heat_up_time_min": 0.67,
+        "portafilter_diameter_mm": 51,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 20.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you strongly prefer heavy E61 chrome thermal mass and standard 58mm cafe ergonomics.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~40 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~20s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "51mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Manual temperature surfing / pressurestat"
+          }
+        ]
+      },
+      "pros": [
+        "Narrow 5.9-inch brushed stainless body fits tight countertops with ~40-second thermoblock warm-up",
+        "Electronic low-pressure pre-infusion burst and three programmable temperature tiers"
+      ],
+      "cons": [
+        "15-bar factory pump and pressurized baskets require an unpressurized 51mm upgrade for true espresso",
+        "Stock Panarello sleeve injects coarse air unless removed or swapped for a Rancilio wand"
+      ],
+      "video_count": 3,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-dedica/"
+    },
+    {
+      "sku_id": "hibrew-h10a",
+      "entity_class": "espresso_machine",
+      "brand": "HiBREW",
+      "model": "H10A",
+      "price_usd": 299.0,
+      "price_tier": "budget",
+      "summary": "Budget 58mm thermoblock machine with digital PID, shot timer, pressure gauge, and programmable pre-infusion.",
+      "specs": {
+        "boiler_type": "thermoblock",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 10.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you want true dual-boiler continuous milk steaming for guests.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~15s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Digital PID temperature control, live brew pressure gauge, and 0-10s pre-infusion under $300",
+        "45-second thermoblock readiness and ~10-bar factory OPV (internally adjustable)"
+      ],
+      "cons": [
+        "Proprietary 3-ear 58mm portafilter lug pattern excludes standard 2-ear E61/Gaggia portafilters",
+        "Passive unheated group head needs a blank flush before pulling light roasts"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/hibrew-h10a/"
+    },
+    {
+      "sku_id": "breville-bambino",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Bambino",
+      "price_usd": 299.95,
+      "price_tier": "budget",
+      "summary": "Ultra-compact ThermoJet espresso machine heating in 3 seconds with PID stability and 9-bar OPV.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 0.05,
+        "portafilter_diameter_mm": 54,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 3.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you strongly prefer heavy E61 chrome thermal mass and standard 58mm cafe ergonomics.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~3s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "54mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "3-second ThermoJet heat-up with instant steam transition",
+        "Factory 9-bar OPV with low-pressure pre-infusion",
+        "Minimal countertop footprint for small kitchens"
+      ],
+      "cons": [
+        "Lightweight chassis moves easily when locking 54mm portafilter",
+        "No three-way solenoid valve leaves wet pucks after extraction"
+      ],
+      "video_count": 3,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/breville-bambino/"
+    },
+    {
+      "sku_id": "flair-pro-2",
+      "entity_class": "espresso_machine",
+      "brand": "Flair",
+      "model": "Pro 2",
+      "price_usd": 325.0,
+      "price_tier": "budget",
+      "summary": "Portable manual lever brewer with pressure gauge and 46mm stainless cylinder for full tactile profiling.",
+      "specs": {
+        "boiler_type": "manual_lever",
+        "pid": false,
+        "heat_up_time_min": 3.0,
+        "portafilter_diameter_mm": 46,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": null,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Travelers and tinkerers chasing real 9-bar espresso shots from a packable manual kit",
+        "skip_if": "Skip if you drink hot milk lattes daily or dislike preheating metal cylinders with a kettle.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "Kettle water + manual preheat"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Brew-only (separate frother needed)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "46mm proprietary lever basket"
+          },
+          {
+            "label": "Workflow",
+            "value": "Manual pressure lever"
+          }
+        ]
+      },
+      "pros": [
+        "Direct manual pressure profiling with integrated 1-10 bar gauge",
+        "Portable breakdown design requires zero pumps or electronics"
+      ],
+      "cons": [
+        "Requires manual kettle water and cylinder preheating workflow",
+        "No steam wand for milk drinks and non-standard 46mm basket"
+      ],
+      "video_count": 3,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/flair-pro-2/"
+    },
+    {
+      "sku_id": "cafelat-robot",
+      "entity_class": "espresso_machine",
+      "brand": "Cafelat",
+      "model": "Robot",
+      "price_usd": 425.0,
+      "price_tier": "budget",
+      "summary": "All-metal direct manual lever brewer with 58mm commercial basket and minimal thermal preheating mass.",
+      "specs": {
+        "boiler_type": "manual_lever",
+        "pid": false,
+        "heat_up_time_min": 1.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": null,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Tactile home baristas who want quiet pressure profiling and zero pump electronics",
+        "skip_if": "Skip if you need push-button morning repeatability or multiple fast milk drinks in a row.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~1 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Brew-only (separate frother needed)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm standard accessories"
+          },
+          {
+            "label": "Workflow",
+            "value": "Manual pressure lever"
+          }
+        ]
+      },
+      "pros": [
+        "Solid cast aluminum and stainless construction with zero electronics to fail",
+        "58mm basket geometry needs minimal preheating for medium-dark roasts"
+      ],
+      "cons": [
+        "No integrated heating element or steam capability",
+        "Dual-arm lever ergonomics require firm downward force for 9-bar pulls"
+      ],
+      "video_count": 3,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/cafelat-robot/"
+    },
+    {
+      "sku_id": "gaggia-classic-pro-evo",
+      "entity_class": "espresso_machine",
+      "brand": "Gaggia",
+      "model": "Classic Pro Evo",
+      "price_usd": 449.0,
+      "price_tier": "budget",
+      "summary": "Classic 58mm single-boiler machine with factory 9-bar OPV spring and commercial brass group.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": false,
+        "heat_up_time_min": 5.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 140,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 45.0,
+        "preinfusion_support": false
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~45s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Manual temperature surfing / pressurestat"
+          }
+        ]
+      },
+      "pros": [
+        "Commercial 58mm chrome-plated brass portafilter and solenoid valve",
+        "US models ship with 9-bar OPV spring and massive mod community"
+      ],
+      "cons": [
+        "No factory PID requires temperature surfing for consistent brew temps",
+        "Small 140ml boiler loses steam pressure quickly on larger milk jugs"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/gaggia-classic-pro-evo/"
+    },
+    {
+      "sku_id": "gaggia-classic-e24",
+      "entity_class": "espresso_machine",
+      "brand": "Gaggia",
+      "model": "Classic E24",
+      "price_usd": 499.0,
+      "price_tier": "budget",
+      "summary": "Updated Gaggia Classic featuring a lead-free brass boiler for improved thermal mass and steam stability.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": false,
+        "heat_up_time_min": 6.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 140,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 45.0,
+        "preinfusion_support": false
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~6 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~45s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Manual temperature surfing / pressurestat"
+          }
+        ]
+      },
+      "pros": [
+        "Upgraded lead-free brass boiler improves thermal stability and steam sustain",
+        "Standard 58mm commercial group with factory 9-bar OPV calibration"
+      ],
+      "cons": [
+        "Still lacks a factory PID controller and digital shot timer",
+        "Requires single-boiler cooldown purge after steaming milk"
+      ],
+      "video_count": 2,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/gaggia-classic-e24/"
+    },
+    {
+      "sku_id": "turin-legato-v2",
+      "entity_class": "espresso_machine",
+      "brand": "Turin",
+      "model": "Legato V2",
+      "price_usd": 499.0,
+      "price_tier": "budget",
+      "summary": "Value-focused 58mm espresso machine combining a 550ml PID brew boiler with a dedicated steam thermoblock.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": true,
+        "heat_up_time_min": 4.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 550,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": true,
+        "steam_heat_up_time_sec": 10.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~4 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~10s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "550ml stainless PID brew boiler plus dedicated thermoblock steam",
+        "Externally accessible OPV adjustment and programmable pre-infusion under $500"
+      ],
+      "cons": [
+        "Thermoblock steam wand power lags behind dedicated steam boilers",
+        "Budget fit-and-finish and unheated passive cup warmer"
+      ],
+      "video_count": 2,
+      "citation_count": 12,
+      "canonical_url": "https://espressodelta.com/skus/turin-legato-v2/"
+    },
+    {
+      "sku_id": "breville-bambino-plus",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Bambino Plus",
+      "price_usd": 499.95,
+      "price_tier": "budget",
+      "summary": "3-second ThermoJet machine adding a three-way solenoid valve and automated milk temperature/texture wand.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 0.05,
+        "portafilter_diameter_mm": 54,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 3.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you strongly prefer heavy E61 chrome thermal mass and standard 58mm cafe ergonomics.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~3s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "54mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Automated hands-free milk texturing plus manual steam control",
+        "Three-way solenoid valve and 3-second ThermoJet heat-up"
+      ],
+      "cons": [
+        "54mm portafilter limits compatibility with commercial 58mm accessories",
+        "Light roast thermal stability benefits from running a blank warm-up shot"
+      ],
+      "video_count": 3,
+      "citation_count": 12,
+      "canonical_url": "https://espressodelta.com/skus/breville-bambino-plus/"
+    },
+    {
+      "sku_id": "delonghi-magnifica-start",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Magnifica Start",
+      "price_usd": 499.95,
+      "price_tier": "budget",
+      "summary": "Entry De'Longhi bean-to-cup with a 13-step steel conical burr grinder, removable front brew group, and manual steam wand.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": false,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Households wanting push-button coffee and milk drinks with minimal counter mess",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Manual pannarello steam wand"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "One-touch bean-to-cup"
+          }
+        ]
+      },
+      "pros": [
+        "Front-accessible compact brew unit pops out for effortless sink rinsing",
+        "13-step steel conical grinder and manual steam wand deliver strong entry value"
+      ],
+      "cons": [
+        "Manual pannarello steam wand requires hands-on milk pitcher handling",
+        "No color screen or multi-user recipe memory at the entry price point"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-magnifica-start/"
+    },
+    {
+      "sku_id": "ninja-luxe-cafe",
+      "entity_class": "espresso_machine",
+      "brand": "Ninja",
+      "model": "Luxe Cafe Premier",
+      "price_usd": 499.99,
+      "price_tier": "budget",
+      "summary": "Weight-dosing 3-in-1 Barista Assist thermoblock system with 53mm basket and automated milk frothing.",
+      "specs": {
+        "boiler_type": "thermoblock",
+        "pid": true,
+        "heat_up_time_min": 0.5,
+        "portafilter_diameter_mm": 53,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 10.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~30 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~10s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "53mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Built-in hopper scale doses by weight and auto-suggests conical grind size via Barista Assist",
+        "9-bar OPV, 53mm non-pressurized basket, and hands-free Dual Froth whisk-plus-steam system"
+      ],
+      "cons": [
+        "Non-standard 53mm lug geometry limits third-party aftermarket baskets and bottomless portafilters",
+        "Automated whisk-and-steam carafe gives less manual control than a traditional steam wand"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/ninja-luxe-cafe/"
+    },
+    {
+      "sku_id": "flair-58",
+      "entity_class": "espresso_machine",
+      "brand": "Flair",
+      "model": "58",
+      "price_usd": 599.0,
+      "price_tier": "prosumer_entry",
+      "summary": "58mm manual lever espresso machine with electric three-level cylinder preheating for repeatable profiling.",
+      "specs": {
+        "boiler_type": "manual_lever",
+        "pid": false,
+        "heat_up_time_min": 5.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": null,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Tactile home baristas who want quiet pressure profiling and zero pump electronics",
+        "skip_if": "Skip if you need push-button morning repeatability or multiple fast milk drinks in a row.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Brew-only (separate frother needed)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm standard accessories"
+          },
+          {
+            "label": "Workflow",
+            "value": "Manual pressure lever"
+          }
+        ]
+      },
+      "pros": [
+        "Standard 58mm commercial portafilter compatibility with full manual lever control",
+        "Electric three-setting cylinder preheater simplifies thermal management"
+      ],
+      "cons": [
+        "External power brick and inline cable clutter the countertop",
+        "No steam wand and still requires separate kettle brew water"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/flair-58/"
+    },
+    {
+      "sku_id": "breville-infuser",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Infuser",
+      "price_usd": 599.95,
+      "price_tier": "prosumer_entry",
+      "summary": "Dedicated 54mm PID thermocoil machine offering the Barista Express brew engine without an integrated grinder.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 1.0,
+        "portafilter_diameter_mm": 54,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you strongly prefer heavy E61 chrome thermal mass and standard 58mm cafe ergonomics.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~1 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~15s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "54mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Digital PID thermocoil, low-pressure pre-infusion, and three-way solenoid valve below $600",
+        "Grinder-free chassis pairs cleanly with higher-grade standalone flat-burr grinders"
+      ],
+      "cons": [
+        "15-second switch between brewing and steaming plus lower steam power than Bambino Plus",
+        "Older retail stock lacks the compact footprint of newer ThermoJet Breville models"
+      ],
+      "video_count": 2,
+      "citation_count": 3,
+      "canonical_url": "https://espressodelta.com/skus/breville-infuser/"
+    },
+    {
+      "sku_id": "delonghi-magnifica-evo",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Magnifica Evo",
+      "price_usd": 649.95,
+      "price_tier": "prosumer_entry",
+      "summary": "Best-selling automatic bean-to-cup with 7 one-touch color icons, 13 steel burr steps, and automated LatteCrema Hot frothing.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": false,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Households wanting push-button coffee and milk drinks with minimal counter mess",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Auto-rinse LatteCrema carafe"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "One-touch bean-to-cup"
+          }
+        ]
+      },
+      "pros": [
+        "LatteCrema Hot carafe produces dense milk foam cleanly with auto-rinse dial",
+        "Removable front-access brew unit and ground coffee bypass chute simplify daily use"
+      ],
+      "cons": [
+        "No display for granular ounce volumes or fine multi-user profile saving",
+        "Plastic drip tray face scratches noticeably without careful wiping"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-magnifica-evo/"
+    },
+    {
+      "sku_id": "philips-3200-lattego",
+      "entity_class": "espresso_machine",
+      "brand": "Philips",
+      "model": "3200 Series LatteGo",
+      "price_usd": 649.99,
+      "price_tier": "prosumer_entry",
+      "summary": "Entry bean-to-cup machine pairing a 12-step ceramic burr grinder with a two-piece tubeless LatteGo carafe.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": false,
+        "heat_up_time_min": 1.0,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Households wanting push-button coffee and milk drinks with minimal counter mess",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~1 min startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "2-piece tubeless LatteGo carafe"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "One-touch bean-to-cup"
+          }
+        ]
+      },
+      "pros": [
+        "Two-part LatteGo milk carafe snaps off and rinses clean in under 15 seconds",
+        "Straightforward touch icons for 5 one-touch black and milk drinks"
+      ],
+      "cons": [
+        "Fixed recipe customization lacks multiple user profiles and brew temp depth",
+        "Smaller internal dose ceiling yields lighter espresso body than manual portafilters"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/philips-3200-lattego/"
+    },
+    {
+      "sku_id": "flair-58-plus-2",
+      "entity_class": "espresso_machine",
+      "brand": "Flair",
+      "model": "58 Plus 2",
+      "price_usd": 695.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Flagship 58mm manual lever press integrating the preheater power supply inside the base with a magnetic shot mirror.",
+      "specs": {
+        "boiler_type": "manual_lever",
+        "pid": false,
+        "heat_up_time_min": 5.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": null,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Tactile home baristas who want quiet pressure profiling and zero pump electronics",
+        "skip_if": "Skip if you need push-button morning repeatability or multiple fast milk drinks in a row.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Brew-only (separate frother needed)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm standard accessories"
+          },
+          {
+            "label": "Workflow",
+            "value": "Manual pressure lever"
+          }
+        ]
+      },
+      "pros": [
+        "Internal base-mounted power supply and single cord eliminate the original external power brick clutter",
+        "Standard 58mm walnut portafilter, dual-spout high-flow basket, and articulated magnetic mirror included"
+      ],
+      "cons": [
+        "No boiler or steam wand; requires separate kettle water and dedicated milk frother",
+        "Still demands physical lever force and manual thermal routine for light-roast back-to-back shots"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/flair-58-plus-2/"
+    },
+    {
+      "sku_id": "breville-barista-express",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Barista Express",
+      "price_usd": 699.95,
+      "price_tier": "prosumer_entry",
+      "summary": "All-in-one thermocoil espresso machine with integrated conical burr grinder and 9-bar factory OPV.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 1.0,
+        "portafilter_diameter_mm": 54,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~1 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~15s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "54mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Integrated grinder, PID thermocoil, and 9-bar OPV in one appliance",
+        "Accessible entry workflow with volumetric shot buttons and pressure gauge"
+      ],
+      "cons": [
+        "Built-in stepped grinder has noticeable retention and coarse step spacing",
+        "Thermocoil takes ~15 seconds to switch into steaming mode"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/breville-barista-express/"
+    },
+    {
+      "sku_id": "delonghi-la-specialista-arte",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "La Specialista Arte",
+      "price_usd": 699.95,
+      "price_tier": "prosumer_entry",
+      "summary": "All-in-one semi-automatic station combining 8-step conical burrs, 3 Active Temperature levels, dosing funnel, and metal tamper.",
+      "specs": {
+        "boiler_type": "thermoblock",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": 51,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 35.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~35s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "51mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "My LatteArt non-pannarello steam wand textures cafe microfoam better than budget tubes",
+        "Includes matching 51mm metal tamper, tamping mat, and locking dosing collar"
+      ],
+      "cons": [
+        "Eight internal grinder settings are coarse for light roasts without micro-step tuning",
+        "51mm portafilter limits third-party competition basket upgrades"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-la-specialista-arte/"
+    },
+    {
+      "sku_id": "breville-barista-express-impress",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Barista Express Impress",
+      "price_usd": 799.95,
+      "price_tier": "prosumer_entry",
+      "summary": "54mm PID thermocoil all-in-one machine adding an assisted lever tamper and smart dose feedback.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 1.0,
+        "portafilter_diameter_mm": 54,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~1 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~15s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "54mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Assisted side-lever Impress Puck System tamps evenly at 22 lb with automatic dose correction",
+        "PID thermocoil, 9-bar OPV, and 25-step Baratza conical burrs reduce beginner mess"
+      ],
+      "cons": [
+        "Standard thermocoil still takes ~15 seconds to switch from brewing to full steam pressure",
+        "Integrated grinder lags behind standalone flat-burr single-dosers for light roasts"
+      ],
+      "video_count": 3,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/breville-barista-express-impress/"
+    },
+    {
+      "sku_id": "breville-barista-pro",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Barista Pro",
+      "price_usd": 849.95,
+      "price_tier": "prosumer_entry",
+      "summary": "ThermoJet all-in-one espresso machine with 3-second heat-up, LCD timer, and Baratza-style M2 burrs.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 0.05,
+        "portafilter_diameter_mm": 54,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 5.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~5s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "54mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "3-second ThermoJet heating with fast transition to 4-hole steam wand",
+        "Upgraded Baratza M2-style conical burrs and digital LCD shot timer"
+      ],
+      "cons": [
+        "Integrated grinder still retains grounds compared to dedicated single-dosers",
+        "54mm portafilter platform limits third-party basket selection"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/breville-barista-pro/"
+    },
+    {
+      "sku_id": "rancilio-silvia",
+      "entity_class": "espresso_machine",
+      "brand": "Rancilio",
+      "model": "Silvia V6",
+      "price_usd": 895.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Heavy-duty Italian single-boiler machine prized for 300ml brass boiler thermal mass and powerful steam.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": false,
+        "heat_up_time_min": 15.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 300,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 60.0,
+        "preinfusion_support": false
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~15 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~60s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Manual temperature surfing / pressurestat"
+          }
+        ]
+      },
+      "pros": [
+        "Commercial-grade stainless chassis, 58mm group, and strong dry steam power",
+        "300ml insulated brass boiler built for decades of home serviceability"
+      ],
+      "cons": [
+        "Lacks stock PID controller, requiring manual temperature surfing",
+        "Longer warm-up and boiler refill/cooldown steps after steaming"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/rancilio-silvia/"
+    },
+    {
+      "sku_id": "philips-5400-lattego",
+      "entity_class": "espresso_machine",
+      "brand": "Philips",
+      "model": "5400 Series LatteGo",
+      "price_usd": 899.99,
+      "price_tier": "prosumer_entry",
+      "summary": "Mid-range LatteGo bean-to-cup machine expanding to 12 drinks, 4 user profiles, a color TFT screen, and Extra Shot boost.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": false,
+        "heat_up_time_min": 1.0,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 15.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Households wanting push-button coffee and milk drinks with minimal counter mess",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~1 min startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "2-piece tubeless LatteGo carafe"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "One-touch bean-to-cup"
+          }
+        ]
+      },
+      "pros": [
+        "Twelve built-in drinks and 4 user profiles cover multi-drinker households",
+        "Extra Shot double-ristretto boost deepens milk drinks without manual re-grinding"
+      ],
+      "cons": [
+        "Same ceramic burr assembly and internal brew group as the cheaper 3200 series",
+        "Tubeless LatteGo foam tends airier and hotter than silky microfoam from a wand"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/philips-5400-lattego/"
+    },
+    {
+      "sku_id": "delonghi-magnifica-plus",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Magnifica Plus",
+      "price_usd": 999.95,
+      "price_tier": "prosumer_entry",
+      "summary": "Upgraded compact bean-to-cup featuring a 3.5-inch full-touch TFT screen, 18 drinks, 4 user profiles, and richer double-dose brewing.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 12.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Households wanting push-button coffee and milk drinks with minimal counter mess",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Auto-rinse LatteCrema carafe"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "One-touch bean-to-cup"
+          }
+        ]
+      },
+      "pros": [
+        "Large ~15g maximum dose capacity and Extra Shot mode pull richer shots than entry peers",
+        "Guided 3.5-inch touchscreen offers 18 recipes, 4 profiles, and prompt descaling alerts"
+      ],
+      "cons": [
+        "Single bean hopper without instant roast swapping or built-in cold foam carafe",
+        "Tall travel tumblers do not fit cleanly underneath the fixed drink spouts"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-magnifica-plus/"
+    },
+    {
+      "sku_id": "profitec-go",
+      "entity_class": "espresso_machine",
+      "brand": "Profitec",
+      "model": "Go",
+      "price_usd": 1059.0,
+      "price_tier": "prosumer_entry",
+      "summary": "German-built 400ml brass single-boiler machine with PID controller, shot timer, and top-access external OPV.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": true,
+        "heat_up_time_min": 6.5,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 400,
+        "factory_opv_pressure_bar": 9.5,
+        "opv_external_adjustment": true,
+        "steam_heat_up_time_sec": 50.0,
+        "preinfusion_support": false
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~6.5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~50s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Externally adjustable top-access OPV screw and stable 400ml PID brass boiler",
+        "Fast 5\u20137 minute boiler heat-up with oversized 2.8L reservoir and shot timer"
+      ],
+      "cons": [
+        "No programmable electronic pre-infusion or dedicated hot water spout",
+        "Single-boiler cooldown flush required between steaming and pulling next shot"
+      ],
+      "video_count": 5,
+      "citation_count": 27,
+      "canonical_url": "https://espressodelta.com/skus/profitec-go/"
+    },
+    {
+      "sku_id": "la-pavoni-europiccola",
+      "entity_class": "espresso_machine",
+      "brand": "La Pavoni",
+      "model": "Europiccola",
+      "price_usd": 1099.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Iconic Italian direct manual lever machine mounted on an 800ml pressurestat boiler with sight glass and continuous steam wand.",
+      "specs": {
+        "boiler_type": "manual_lever",
+        "pid": false,
+        "heat_up_time_min": 8.0,
+        "portafilter_diameter_mm": 51,
+        "boiler_capacity_ml": 800,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Tactile home baristas who want quiet pressure profiling and zero pump electronics",
+        "skip_if": "Skip if you need push-button morning repeatability or multiple fast milk drinks in a row.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~8 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous lever steam boiler"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "51mm proprietary lever basket"
+          },
+          {
+            "label": "Workflow",
+            "value": "Manual pressure lever"
+          }
+        ]
+      },
+      "pros": [
+        "Direct tactile lever control over pre-infusion and extraction curve with zero pump noise",
+        "Pressurized 800ml brass boiler delivers effortless dry steam alongside brewing"
+      ],
+      "cons": [
+        "Grouphead thermal runaway after 2 to 3 back-to-back pulls without temperature strips",
+        "51mm lever baskets demand fine dialing and careful thermal routine"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/la-pavoni-europiccola/"
+    },
+    {
+      "sku_id": "lelit-victoria",
+      "entity_class": "espresso_machine",
+      "brand": "Lelit",
+      "model": "Victoria",
+      "price_usd": 1099.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Compact 300ml brass single-boiler machine with LCC PID controller and programmable pre-infusion.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": true,
+        "heat_up_time_min": 5.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 300,
+        "factory_opv_pressure_bar": 9.5,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 45.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~45s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Includes LCC PID interface with programmable pre-infusion and shot timer",
+        "Compact brushed stainless footprint with commercial 58mm portafilter"
+      ],
+      "cons": [
+        "OPV requires opening the top housing for adjustment",
+        "Slightly higher shot-to-shot intra-brew drop than Profitec Go's 400ml boiler"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/lelit-victoria/"
+    },
+    {
+      "sku_id": "quick-mill-pop-up",
+      "entity_class": "espresso_machine",
+      "brand": "Quick Mill",
+      "model": "Pop Up",
+      "price_usd": 1195.0,
+      "price_tier": "prosumer_entry",
+      "summary": "Compact Italian PID single boiler with integrated front flow-control paddle, external OPV adjustment, and side-load water tank.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": true,
+        "heat_up_time_min": 6.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 450,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": true,
+        "steam_heat_up_time_sec": 40.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~6 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~40s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Built-in needle valve flow profiling and PID shot timer at roughly $1,200",
+        "Side-access water reservoir refills smoothly underneath low kitchen cabinets"
+      ],
+      "cons": [
+        "Single 450ml boiler still requires roughly 40 seconds to transition up to steam pressure",
+        "Flow dial and steam knob ergonomics sit tighter together on the narrow chassis"
+      ],
+      "video_count": 2,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/quick-mill-pop-up/"
+    },
+    {
+      "sku_id": "delonghi-dinamica-plus",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Dinamica Plus",
+      "price_usd": 1299.95,
+      "price_tier": "mid_range",
+      "summary": "Connected mid-range super-automatic adding a 3.5-inch TFT touchscreen, TrueBrew over ice, dual-cup brewing, and stainless accents.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 12.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Multi-drinker kitchens prioritizing one-touch drink variety and customizable profiles",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Auto-rinse LatteCrema carafe"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "One-touch bean-to-cup"
+          }
+        ]
+      },
+      "pros": [
+        "Dedicated thermal LatteCrema carafe plus app-assisted drink customization",
+        "Pulls twin espresso shots simultaneously and handles smooth over-ice recipes"
+      ],
+      "cons": [
+        "Older interface and single-hopper layout feel dated beside the newer Rivelia",
+        "No cold milk foam carafe for iced cappuccinos"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-dinamica-plus/"
+    },
+    {
+      "sku_id": "odyssey-argos",
+      "entity_class": "espresso_machine",
+      "brand": "Odyssey",
+      "model": "Argos",
+      "price_usd": 1350.0,
+      "price_tier": "mid_range",
+      "summary": "Convertible spring and direct manual lever machine with a 600ml PID-controlled boiler and steam wand.",
+      "specs": {
+        "boiler_type": "manual_lever",
+        "pid": true,
+        "heat_up_time_min": 7.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 600,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 30.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Tactile home baristas who want quiet pressure profiling and zero pump electronics",
+        "skip_if": "Skip if you need push-button morning repeatability or multiple fast milk drinks in a row.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~7 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous lever steam boiler"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm standard accessories"
+          },
+          {
+            "label": "Workflow",
+            "value": "Manual pressure lever"
+          }
+        ]
+      },
+      "pros": [
+        "Swappable spring-lever and direct-lever mechanics with 58mm portafilter",
+        "Closed 600ml PID boiler enables steam pre-infusion and 30-second steam boost"
+      ],
+      "cons": [
+        "Thermal equilibrium across group and boiler requires managing shot cadence",
+        "Compact steam wand tip demands focused technique for silky microfoam"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/odyssey-argos/"
+    },
+    {
+      "sku_id": "fellow-series-1",
+      "entity_class": "espresso_machine",
+      "brand": "Fellow",
+      "model": "Espresso Series 1",
+      "price_usd": 1495.0,
+      "price_tier": "mid_range",
+      "summary": "Boosted-boiler 58mm espresso machine combining flow-through heating, PID group control, and shot profiling.",
+      "specs": {
+        "boiler_type": "single_boiler",
+        "pid": true,
+        "heat_up_time_min": 2.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 120,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 5.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Busy weekday espresso drinkers who want near-instant heat-up before work",
+        "skip_if": "Skip if you want true dual-boiler continuous milk steaming for guests.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~2 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Single boiler wait (~5s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "2-minute heat-up with programmable multi-stage pressure and pre-infusion profiling",
+        "Auto-sensing steam wand with integrated temperature probe for milk drinks"
+      ],
+      "cons": [
+        "Patented boosted-boiler architecture relies on proprietary electronics",
+        "No mechanical rotary flow paddle; profiling is configured via screen/app"
+      ],
+      "video_count": 2,
+      "citation_count": 8,
+      "canonical_url": "https://espressodelta.com/skus/fellow-series-1/"
+    },
+    {
+      "sku_id": "breville-barista-touch-impress",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Barista Touch Impress",
+      "price_usd": 1499.95,
+      "price_tier": "mid_range",
+      "summary": "3-second ThermoJet touchscreen espresso machine pairing Baratza M2 burrs with Impress lever tamping.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 0.05,
+        "portafilter_diameter_mm": 54,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 3.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~3s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "54mm proprietary ecosystem"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "3-second ThermoJet warm-up and near-instant steam transition plus Auto MilQ plant-milk profiles",
+        "Guided touchscreen dial-in with Baratza European Precision burrs and lever tamping"
+      ],
+      "cons": [
+        "54mm group and fixed pre-infusion limit enthusiast profiling compared to 58mm machines",
+        "Single ThermoJet cannot pull espresso and steam milk simultaneously"
+      ],
+      "video_count": 3,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/breville-barista-touch-impress/"
+    },
+    {
+      "sku_id": "delonghi-rivelia",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Rivelia",
+      "price_usd": 1499.95,
+      "price_tier": "mid_range",
+      "summary": "Compact bean-to-cup with two quick-swap Bean Switch hoppers, Bean Adapt dialing guidance, and a 3.5-inch touchscreen.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 10.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Multi-drinker kitchens prioritizing one-touch drink variety and customizable profiles",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Auto-rinse LatteCrema carafe"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "Swap hoppers + Bean Adapt"
+          }
+        ]
+      },
+      "pros": [
+        "Twist-off interchangeable hoppers let regular and decaf beans switch effortlessly",
+        "Bean Adapt tunes grind, dose, and temperature for specific bean roasts"
+      ],
+      "cons": [
+        "Smaller 1.4L side water reservoir needs frequent refilling for large households",
+        "Ships standard with only the LatteCrema Hot carafe in the US box"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-rivelia/"
+    },
+    {
+      "sku_id": "lelit-mara-x",
+      "entity_class": "espresso_machine",
+      "brand": "Lelit",
+      "model": "Mara X V2",
+      "price_usd": 1699.0,
+      "price_tier": "mid_range",
+      "summary": "Compact E61 heat-exchanger machine with dual-probe PID management prioritizing brew temperature stability.",
+      "specs": {
+        "boiler_type": "heat_exchanger",
+        "pid": true,
+        "heat_up_time_min": 24.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 1800,
+        "factory_opv_pressure_bar": 9.5,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Back-to-back milk drinkers who love classic Italian E61 levers and continuous steam power",
+        "skip_if": "Skip if a 20+ minute morning heat-up or periodic cooling flushes frustrate your routine.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~24 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous HX boiler steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "1.8L stainless HX boiler allows simultaneous brewing and steaming without cooling flushes",
+        "Smart Brew-priority PID probes stabilize E61 brew temperatures better than classic HXs"
+      ],
+      "cons": [
+        "24-minute E61 thermosyphon warm-up time from cold start",
+        "Steam pressure rises after idle periods in Brew Priority unless triggered by shot"
+      ],
+      "video_count": 2,
+      "citation_count": 11,
+      "canonical_url": "https://espressodelta.com/skus/lelit-mara-x/"
+    },
+    {
+      "sku_id": "breville-dual-boiler",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Dual Boiler",
+      "price_usd": 1699.95,
+      "price_tier": "mid_range",
+      "summary": "PID-controlled dual-boiler machine with actively heated saturated group and programmable pre-infusion.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 5.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 300,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Actively heated 58mm saturated group delivers flagship-grade thermal stability",
+        "Programmable pre-infusion pressure/duration and easy slayer-style flow mod"
+      ],
+      "cons": [
+        "Appliance-grade internal tubing and seals require periodic O-ring maintenance",
+        "Less heirloom steel/brass aesthetic than traditional Italian E61 machines"
+      ],
+      "video_count": 2,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/breville-dual-boiler/"
+    },
+    {
+      "sku_id": "ascaso-steel-duo-pid",
+      "entity_class": "espresso_machine",
+      "brand": "Ascaso",
+      "model": "Steel Duo PID",
+      "price_usd": 1795.0,
+      "price_tier": "mid_range",
+      "summary": "Dual-thermoblock PID espresso machine featuring 3-minute heat-up, pre-infusion, and external OPV.",
+      "specs": {
+        "boiler_type": "thermoblock",
+        "pid": true,
+        "heat_up_time_min": 3.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": true,
+        "steam_heat_up_time_sec": 5.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Fast dual-block transition (~5s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Dual thermoblocks heat up in ~3 minutes with minimal standby energy draw",
+        "Externally adjustable OPV and programmable electronic pre-infusion"
+      ],
+      "cons": [
+        "Thermoblock steam wand has lower velocity than dedicated dual steam boilers",
+        "20A electrical circuit recommended for full simultaneous peak output in US"
+      ],
+      "video_count": 2,
+      "citation_count": 13,
+      "canonical_url": "https://espressodelta.com/skus/ascaso-steel-duo-pid/"
+    },
+    {
+      "sku_id": "lelit-elizabeth",
+      "entity_class": "espresso_machine",
+      "brand": "Lelit",
+      "model": "Elizabeth",
+      "price_usd": 1799.0,
+      "price_tier": "mid_range",
+      "summary": "Compact 58mm dual-boiler machine with steam-assisted pre-infusion, PID control, and shot timer.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 10.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 300,
+        "factory_opv_pressure_bar": 9.5,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~10 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Independent 300ml brew and 600ml steam boilers with fast ~10-minute warm-up",
+        "Steam-boiler pre-infusion mimics gentle E61 line-pressure saturation"
+      ],
+      "cons": [
+        "Smaller vibratory pump chassis lacks rotary pump plumbing option",
+        "LCC menu buttons and tiny OLED display feel dated next to touchscreens"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/lelit-elizabeth/"
+    },
+    {
+      "sku_id": "delonghi-eletta-explore",
+      "entity_class": "espresso_machine",
+      "brand": "De'Longhi",
+      "model": "Eletta Explore",
+      "price_usd": 1799.95,
+      "price_tier": "mid_range",
+      "summary": "Flagship De'Longhi super-automatic with dual Hot and Cool LatteCrema carafes, Cold Extraction coffee, and 40+ touchscreen drinks.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 10.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Multi-drinker kitchens prioritizing one-touch drink variety and customizable profiles",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Dual Hot & Cool LatteCrema carafes"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "40+ hot & iced one-touch profiles"
+          }
+        ]
+      },
+      "pros": [
+        "Includes separate Hot and Cool milk carafes plus sub-5-minute Cold Extraction brews",
+        "Fold-down drip tray extension clears tall 16-ounce travel mugs"
+      ],
+      "cons": [
+        "Two separate carafes and large footprint demand extra kitchen storage space",
+        "Higher price puts it near the Jura E8 and metal-clad KitchenAid KF8"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/delonghi-eletta-explore/"
+    },
+    {
+      "sku_id": "rocket-appartamento",
+      "entity_class": "espresso_machine",
+      "brand": "Rocket",
+      "model": "Appartamento",
+      "price_usd": 1850.0,
+      "price_tier": "mid_range",
+      "summary": "Compact E61 heat-exchanger espresso machine with 1.8L copper boiler and pressurestat control.",
+      "specs": {
+        "boiler_type": "heat_exchanger",
+        "pid": false,
+        "heat_up_time_min": 20.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 1800,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Back-to-back milk drinkers who love classic Italian E61 levers and continuous steam power",
+        "skip_if": "Skip if a 20+ minute morning heat-up or periodic cooling flushes frustrate your routine.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~20 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous HX boiler steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Manual temperature surfing / pressurestat"
+          }
+        ]
+      },
+      "pros": [
+        "Iconic compact stainless chassis with 1.8L copper heat-exchanger boiler and powerful simultaneous steam",
+        "Mechanical E61 group with lever pre-infusion chamber and serviceable brass valves"
+      ],
+      "cons": [
+        "No PID digital temperature controller; requires cooling flushes when idling hot",
+        "20+ minute E61 warm-up wait from cold start"
+      ],
+      "video_count": 2,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/rocket-appartamento/"
+    },
+    {
+      "sku_id": "rancilio-silvia-pro-x",
+      "entity_class": "espresso_machine",
+      "brand": "Rancilio",
+      "model": "Silvia Pro X",
+      "price_usd": 1970.0,
+      "price_tier": "mid_range",
+      "summary": "Commercial-build dual-boiler PID espresso machine with soft pre-infusion and brew pressure gauge.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 10.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 300,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~10 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "300ml brew boiler and 1L stainless steam boiler with dual PID control",
+        "Tank-built stainless chassis with soft 6-second pre-infusion and strong steam"
+      ],
+      "cons": [
+        "Shallow drip tray fills quickly and requires careful removal",
+        "Pre-infusion is fixed-pressure soft infusion rather than full flow profiling"
+      ],
+      "video_count": 2,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/rancilio-silvia-pro-x/"
+    },
+    {
+      "sku_id": "rocket-appartamento-tca",
+      "entity_class": "espresso_machine",
+      "brand": "Rocket",
+      "model": "Appartamento TCA",
+      "price_usd": 1995.0,
+      "price_tier": "mid_range",
+      "summary": "Redesigned E61 heat exchanger adding 4-step TCA PID temperature adjustment and insulated 1.8L boiler.",
+      "specs": {
+        "boiler_type": "heat_exchanger",
+        "pid": true,
+        "heat_up_time_min": 18.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 1800,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Back-to-back milk drinkers who love classic Italian E61 levers and continuous steam power",
+        "skip_if": "Skip if a 20+ minute morning heat-up or periodic cooling flushes frustrate your routine.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~18 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous HX boiler steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Internal PID controller offers four selectable boiler temperature/pressure levels without a front screen",
+        "TEA-coated insulated 1.8L copper boiler and updated 4-hole cool-touch steam wand tip"
+      ],
+      "cons": [
+        "E61 thermosyphon group still needs 25-30 minutes to reach full thermal equilibrium",
+        "Adjusting the OPV requires opening the outer case rather than an external screw"
+      ],
+      "video_count": 2,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/rocket-appartamento-tca/"
+    },
+    {
+      "sku_id": "meraki-espresso",
+      "entity_class": "espresso_machine",
+      "brand": "Meraki",
+      "model": "Espresso Machine",
+      "price_usd": 1999.0,
+      "price_tier": "mid_range",
+      "summary": "Dual-boiler rotary-pump espresso station featuring Timemore conical grinder, heated 58mm group, and dual scales.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 3.5,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 350,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3.5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Dual stainless steel boilers (350ml brew, 550ml steam), rotary pump, and actively heated 58mm group",
+        "Integrated Timemore conical burrs plus dual scales enable genuine grind-by-weight and brew-by-weight"
+      ],
+      "cons": [
+        "Deep all-in-one footprint and integrated touchscreen electronics add complexity over modular setups",
+        "Early V1 firmware shipped without configurable pre-infusion until later V2 software updates"
+      ],
+      "video_count": 3,
+      "citation_count": 10,
+      "canonical_url": "https://espressodelta.com/skus/meraki-espresso/"
+    },
+    {
+      "sku_id": "breville-oracle-jet",
+      "entity_class": "espresso_machine",
+      "brand": "Breville",
+      "model": "Oracle Jet",
+      "price_usd": 1999.95,
+      "price_tier": "mid_range",
+      "summary": "58mm dual-ThermoJet flagship all-in-one featuring heated group head, auto dose-tamp, and Cold Brew.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 0.05,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 3.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Single-footprint kitchens wanting an integrated grinder and semi-automatic portafilter control",
+        "skip_if": "Skip if you already own a strong standalone grinder or frequently swap multiple coffee roasts.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3 sec"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Fast dual-block transition (~5s)"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Second ThermoJet actively heats the 58mm commercial group head in seconds without boiler wait",
+        "45-setting Baratza burr grinder with automated fan tamping and Auto MilQ texturing"
+      ],
+      "cons": [
+        "Secondary ThermoJet cannot steam simultaneously alongside shot extraction like a dual boiler",
+        "Internal tamping fan sets dose by volume/height rather than gram scale weight"
+      ],
+      "video_count": 3,
+      "citation_count": 9,
+      "canonical_url": "https://espressodelta.com/skus/breville-oracle-jet/"
+    },
+    {
+      "sku_id": "kitchenaid-kf8",
+      "entity_class": "espresso_machine",
+      "brand": "KitchenAid",
+      "model": "KF8",
+      "price_usd": 1999.99,
+      "price_tier": "mid_range",
+      "summary": "QuietCraft metal-clad super-automatic featuring a 5-inch touchscreen, plant-milk foaming mode, 40+ drinks, and removable hopper.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 10.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Multi-drinker kitchens prioritizing one-touch drink variety and customizable profiles",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Automated milk siphon tube"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Removable rinse-clean brew unit"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "40+ hot & iced one-touch profiles"
+          }
+        ]
+      },
+      "pros": [
+        "Dedicated plant-milk calibration textures oat, almond, and soy drinks smoothly",
+        "Heavy stainless/metal body runs noticeably quieter than typical plastic machines"
+      ],
+      "cons": [
+        "Proprietary milk hose design takes slightly more rinsing than LatteGo carafes",
+        "Lacks cold-extraction brewing modes offered on De'Longhi Eletta Explore"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/kitchenaid-kf8/"
+    },
+    {
+      "sku_id": "jura-e8",
+      "entity_class": "espresso_machine",
+      "brand": "Jura",
+      "model": "E8",
+      "price_usd": 2499.0,
+      "price_tier": "flagship",
+      "summary": "Swiss-engineered flagship bean-to-cup with P.E.P. extraction, P.A.G.2 conical burrs, and automated sealed-group cleaning.",
+      "specs": {
+        "boiler_type": "super_automatic",
+        "pid": true,
+        "heat_up_time_min": 0.75,
+        "portafilter_diameter_mm": null,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": 15.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 10.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Multi-drinker kitchens prioritizing one-touch drink variety and customizable profiles",
+        "skip_if": "Skip if you want cafe-level 58mm manual extraction control, single-dose bean dialing, or textured latte art microfoam.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~45 sec startup"
+          },
+          {
+            "label": "Milk System",
+            "value": "Automated milk siphon tube"
+          },
+          {
+            "label": "Brew Care",
+            "value": "Closed self-clean tablet cycles"
+          },
+          {
+            "label": "Drink Speed",
+            "value": "One-touch bean-to-cup"
+          }
+        ]
+      },
+      "pros": [
+        "3D variable brewing unit (5-16g) and P.E.P. pulsing deliver syrupy espresso intensity",
+        "Sealed internal group runs automated cleaning tablet cycles with zero manual takedown"
+      ],
+      "cons": [
+        "Closed internal brew group cannot be pulled out for sink washing",
+        "High upfront cost ($2,499) and proprietary filter cartridges increase upkeep expense"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/jura-e8/"
+    },
+    {
+      "sku_id": "profitec-pro-600",
+      "entity_class": "espresso_machine",
+      "brand": "Profitec",
+      "model": "Pro 600",
+      "price_usd": 2499.0,
+      "price_tier": "flagship",
+      "summary": "E61 dual-boiler machine with dual stainless boilers, PID display, and accessible OPV adjustment.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 18.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 750,
+        "factory_opv_pressure_bar": 9.5,
+        "opv_external_adjustment": true,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~18 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "750ml brew boiler and 1L steam boiler deliver effortless back-to-back drinks",
+        "Clean German wiring layout with PID shot timer and accessible OPV screw"
+      ],
+      "cons": [
+        "Vibratory pump only (no direct water line plumbing)",
+        "18-minute E61 group warm-up requires a smart plug for morning convenience"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/profitec-pro-600/"
+    },
+    {
+      "sku_id": "lelit-bianca-v3",
+      "entity_class": "espresso_machine",
+      "brand": "Lelit",
+      "model": "Bianca V3",
+      "price_usd": 2999.0,
+      "price_tier": "flagship",
+      "summary": "Flagship E61 dual-boiler machine with rotary pump, wood flow-control paddle, and low-flow modes.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 18.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 800,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~18 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Includes mechanical flow-control paddle, rotary pump, and movable water tank",
+        "V3 software adds electronic low-flow pre-infusion and sleep mode options"
+      ],
+      "cons": [
+        "18-minute E61 heat-up lag without smart-plug pre-scheduling",
+        "Manual needle-valve paddle lacks automated digital repeatability of DE1"
+      ],
+      "video_count": 2,
+      "citation_count": 7,
+      "canonical_url": "https://espressodelta.com/skus/lelit-bianca-v3/"
+    },
+    {
+      "sku_id": "ecm-synchronika",
+      "entity_class": "espresso_machine",
+      "brand": "ECM",
+      "model": "Synchronika",
+      "price_usd": 3249.0,
+      "price_tier": "flagship",
+      "summary": "Heirloom German E61 dual-boiler machine with whisper-quiet rotary pump and 2-bar steam power.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 20.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 750,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~20 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Exceptional German stainless build quality with rotary pump and plumb-in option",
+        "2L steam boiler runs up to 2 bar for cafe-speed milk steaming"
+      ],
+      "cons": [
+        "Heavy ~66 lb footprint with ~20-minute E61 heat-up time",
+        "Flow control requires purchasing an optional E61 flow-control kit"
+      ],
+      "video_count": 2,
+      "citation_count": 5,
+      "canonical_url": "https://espressodelta.com/skus/ecm-synchronika/"
+    },
+    {
+      "sku_id": "decent-de1pro",
+      "entity_class": "espresso_machine",
+      "brand": "Decent",
+      "model": "DE1Pro",
+      "price_usd": 3699.0,
+      "price_tier": "flagship",
+      "summary": "Digitally controlled dual-thermocoil espresso machine with real-time flow, pressure, and thermal profiling.",
+      "specs": {
+        "boiler_type": "thermocoil",
+        "pid": true,
+        "heat_up_time_min": 3.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": null,
+        "factory_opv_pressure_bar": null,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 5.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Straight espresso and single-latte drinkers prioritizing brass thermal mass at mid-tier cost",
+        "skip_if": "Skip if you regularly pull 3+ consecutive milk drinks and dislike waiting between brew and steam modes.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~3 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "~5s transition to steam"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Unmatched telemetry and programmable pressure, flow, and temperature decline profiles",
+        "3-minute startup with active hot/cold water manifold mixing"
+      ],
+      "cons": [
+        "Dual-vibratory pump acoustic profile is noisier than rotary machines",
+        "Single-boiler-style workflow switches between brewing and steaming phases"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/decent-de1pro/"
+    },
+    {
+      "sku_id": "la-marzocco-linea-micra",
+      "entity_class": "espresso_machine",
+      "brand": "La Marzocco",
+      "model": "Linea Micra",
+      "price_usd": 3900.0,
+      "price_tier": "flagship",
+      "summary": "Compact commercial-grade dual-boiler machine with 5-minute heat-up and convertible 58mm portafilter.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 5.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 250,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": false,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~5 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "5-minute heat-up with integrated group-boiler design and commercial rotary pump",
+        "Effortless dry steam power in a compact home footprint"
+      ],
+      "cons": [
+        "Tight cup clearance limits taller latte mugs and large scales",
+        "Pre-brewing timing requires app configuration and lacks active flow profiling"
+      ],
+      "video_count": 2,
+      "citation_count": 4,
+      "canonical_url": "https://espressodelta.com/skus/la-marzocco-linea-micra/"
+    },
+    {
+      "sku_id": "la-marzocco-linea-mini-r",
+      "entity_class": "espresso_machine",
+      "brand": "La Marzocco",
+      "model": "Linea Mini R",
+      "price_usd": 5900.0,
+      "price_tier": "flagship",
+      "summary": "Redesigned commercial-grade flagship dual boiler adding a digital shot timer, soft pre-infusion, and effortless top OPV tuning.",
+      "specs": {
+        "boiler_type": "dual_boiler",
+        "pid": true,
+        "heat_up_time_min": 10.0,
+        "portafilter_diameter_mm": 58,
+        "boiler_capacity_ml": 170,
+        "factory_opv_pressure_bar": 9.0,
+        "opv_external_adjustment": true,
+        "steam_heat_up_time_sec": 0.0,
+        "preinfusion_support": true
+      },
+      "workflow_insights": {
+        "best_for": "Daily milk-drink hosts who want simultaneous steaming and repeatable PID shots",
+        "skip_if": "Skip if counter depth is tight or you only pull 1 to 2 black shots per morning.",
+        "metrics": [
+          {
+            "label": "Ready Time",
+            "value": "~10 min"
+          },
+          {
+            "label": "Milk Cadence",
+            "value": "Simultaneous steam and brew"
+          },
+          {
+            "label": "Basket Standard",
+            "value": "58mm commercial standard"
+          },
+          {
+            "label": "Temp Control",
+            "value": "Digital PID stability"
+          }
+        ]
+      },
+      "pros": [
+        "Huge 3,000ml steam boiler and whisper-quiet rotary pump handle rapid hosting sessions",
+        "Adds top-access pump pressure adjustment, two-piece drip tray, and OLED shot timer"
+      ],
+      "cons": [
+        "$5,900 flagship price commands a $2,000 premium over the Linea Micra",
+        "App dependency for brew-by-weight, pre-infusion timing, and Eco scheduling"
+      ],
+      "video_count": 2,
+      "citation_count": 6,
+      "canonical_url": "https://espressodelta.com/skus/la-marzocco-linea-mini-r/"
+    }
+  ]
+}

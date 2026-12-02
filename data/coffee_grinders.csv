@@ -1,0 +1,36 @@
+sku_id,brand,model,price_usd,price_tier,burr_size_mm,burr_geometry,retention_g,retention_with_bellows_g,retention_without_bellows_g,rpm_min,rpm_max,variable_rpm,single_dose,stepless,espresso_capable,video_count,citation_count,canonical_url
+kingrinder-k6,KINGrinder,K6,99.0,budget,48,conical,0.1,,0.1,,,False,True,False,True,2,8,https://espressodelta.com/skus/kingrinder-k6/
+fellow-opus,Fellow,Opus,195.0,budget,40,conical,0.2,,0.2,350,350,False,True,False,True,2,11,https://espressodelta.com/skus/fellow-opus/
+1zpresso-j-ultra,1Zpresso,J-Ultra,199.0,budget,48,conical,0.1,,0.1,,,False,True,False,True,2,9,https://espressodelta.com/skus/1zpresso-j-ultra/
+baratza-encore-esp,Baratza,Encore ESP,199.95,budget,40,conical,0.5,,0.5,550,550,False,False,False,True,2,11,https://espressodelta.com/skus/baratza-encore-esp/
+breville-smart-grinder-pro,Breville,Smart Grinder Pro,199.95,budget,40,conical,1.5,,1.5,450,450,False,False,False,True,2,5,https://espressodelta.com/skus/breville-smart-grinder-pro/
+turin-df54,Turin,DF54,229.0,budget,54,flat,0.1,0.1,0.4,1400,1400,False,True,True,True,2,10,https://espressodelta.com/skus/turin-df54/
+varia-vs3,Varia,VS3,299.0,budget,38,conical,0.1,0.1,0.4,170,170,False,True,True,True,2,13,https://espressodelta.com/skus/varia-vs3/
+baratza-encore-esp-pro,Baratza,Encore ESP Pro,299.95,budget,40,conical,0.4,,0.4,550,550,False,False,True,True,2,8,https://espressodelta.com/skus/baratza-encore-esp-pro/
+comandante-c40-mk4,Comandante,C40 MK4,325.0,budget,39,conical,0.1,,0.1,,,False,True,False,True,2,8,https://espressodelta.com/skus/comandante-c40-mk4/
+fellow-ode-gen-2,Fellow,Ode Gen 2,345.0,budget,64,flat,0.1,,0.1,1400,1400,False,True,False,False,2,7,https://espressodelta.com/skus/fellow-ode-gen-2/
+option-o-lagom-mini,Option-O,Lagom Mini,375.0,prosumer_entry,48,conical,0.1,,0.1,140,140,False,True,True,True,2,8,https://espressodelta.com/skus/option-o-lagom-mini/
+turin-df64-gen-2,Turin,DF64 Gen 2,399.0,prosumer_entry,64,flat,0.1,0.1,0.4,1400,1400,False,True,True,True,2,6,https://espressodelta.com/skus/turin-df64-gen-2/
+baratza-sette-270,Baratza,Sette 270,399.95,prosumer_entry,40,conical,0.6,,0.6,550,550,False,False,True,True,2,10,https://espressodelta.com/skus/baratza-sette-270/
+eureka-mignon-zero,Eureka,Mignon Zero,449.0,prosumer_entry,55,flat,0.2,0.2,0.7,1350,1350,False,True,True,True,2,10,https://espressodelta.com/skus/eureka-mignon-zero/
+turin-cf64v,Turin,CF64V,449.0,prosumer_entry,64,flat,0.1,0.1,0.3,800,1800,True,True,True,True,2,11,https://espressodelta.com/skus/turin-cf64v/
+eureka-mignon-silenzio,Eureka,Mignon Silenzio,479.0,prosumer_entry,55,flat,1.4,,1.4,1350,1350,False,False,True,True,2,10,https://espressodelta.com/skus/eureka-mignon-silenzio/
+option-o-lagom-casa,Option-O,Lagom Casa,525.0,prosumer_entry,65,conical,0.1,,0.1,140,140,False,True,True,True,2,9,https://espressodelta.com/skus/option-o-lagom-casa/
+turin-df64v,Turin,DF64V,589.0,prosumer_entry,64,flat,0.1,0.1,0.3,600,1800,True,True,True,True,2,13,https://espressodelta.com/skus/turin-df64v/
+mahlkonig-x54,Mahlkonig,X54,599.0,prosumer_entry,54,flat,1.6,,1.6,1050,1050,False,False,True,True,2,10,https://espressodelta.com/skus/mahlkonig-x54/
+timemore-sculptor-064s,Timemore,Sculptor 064S,599.0,prosumer_entry,64,flat,0.1,,0.1,800,1200,True,True,True,True,2,11,https://espressodelta.com/skus/timemore-sculptor-064s/
+niche-zero,Niche,Zero,630.0,prosumer_entry,63,conical,0.1,,0.1,330,330,False,True,True,True,2,9,https://espressodelta.com/skus/niche-zero/
+eureka-mignon-specialita,Eureka,Mignon Specialita,679.0,mid_range,55,flat,1.2,,1.2,1350,1350,False,False,True,True,2,6,https://espressodelta.com/skus/eureka-mignon-specialita/
+turin-df83,Turin,DF83 V2,699.0,mid_range,83,flat,0.2,0.2,0.6,1400,1400,False,True,True,True,2,12,https://espressodelta.com/skus/turin-df83/
+eureka-mignon-libra,Eureka,Mignon Libra,799.0,mid_range,55,flat,1.2,,1.2,1350,1350,False,False,True,True,2,8,https://espressodelta.com/skus/eureka-mignon-libra/
+timemore-sculptor-078s,Timemore,Sculptor 078S,799.0,mid_range,78,flat,0.1,,0.1,800,1400,True,True,True,True,2,7,https://espressodelta.com/skus/timemore-sculptor-078s/
+turin-df83v,Turin,DF83V,849.0,mid_range,83,flat,0.1,0.1,0.4,300,1600,True,True,True,True,2,14,https://espressodelta.com/skus/turin-df83v/
+varia-vs6,Varia,VS6,850.0,mid_range,58,flat,0.1,0.1,0.2,500,1600,True,True,True,True,2,14,https://espressodelta.com/skus/varia-vs6/
+mazzer-philos,Mazzer,Philos,1095.0,mid_range,64,flat,0.1,,0.1,1400,1400,False,True,False,True,2,9,https://espressodelta.com/skus/mazzer-philos/
+niche-duo,Niche,Duo,1195.0,mid_range,83,flat,0.2,,0.2,460,460,False,True,True,True,2,8,https://espressodelta.com/skus/niche-duo/
+fiorenzato-allground-sense,Fiorenzato,AllGround Sense,1199.0,mid_range,64,flat,1.0,,1.0,1400,1400,False,False,True,True,2,6,https://espressodelta.com/skus/fiorenzato-allground-sense/
+zerno-z1,Zerno,Z1,1395.0,flagship,64,flat,0.1,,0.1,1000,1000,False,True,True,True,2,7,https://espressodelta.com/skus/zerno-z1/
+option-o-lagom-p64,Option-O,Lagom P64,1585.0,flagship,64,flat,0.1,0.1,0.2,300,1600,True,True,True,True,2,9,https://espressodelta.com/skus/option-o-lagom-p64/
+weber-key,Weber,Key,1995.0,flagship,83,conical,0.1,,0.1,30,150,True,True,False,True,2,11,https://espressodelta.com/skus/weber-key/
+kafatek-monolith-flat-max,Kafatek,Monolith Flat MAX,3600.0,flagship,98,flat,0.1,0.1,0.2,200,400,True,True,True,True,2,11,https://espressodelta.com/skus/kafatek-monolith-flat-max/
+weber-eg-1,Weber,EG-1,3750.0,flagship,80,flat,0.1,,0.1,300,1500,True,True,False,True,2,9,https://espressodelta.com/skus/weber-eg-1/
