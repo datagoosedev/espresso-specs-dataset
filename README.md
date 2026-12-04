@@ -51,6 +51,10 @@ print(low_ret[["brand", "model", "burr_size_mm", "burr_geometry", "retention_g"]
 - `rpm_min`, `rpm_max`, `variable_rpm`, `single_dose`, `stepless`, `espresso_capable`
 - `video_count`, `citation_count`, `canonical_url`
 
+## Pipeline & Transcript Tooling
+
+Timestamped YouTube review transcript extraction in our verification pipeline uses [Supadata](https://supadata.ai/?ref=espressodelta) *(developer referral link; all dataset CSV/JSON files remain 100% affiliate-free)*.
+
 ## License & Attribution
 
 Released under [CC-BY-4.0](LICENSE). Please link back to [Espresso Delta](https://espressodelta.com/) when redistributing or training on derived analyses.
