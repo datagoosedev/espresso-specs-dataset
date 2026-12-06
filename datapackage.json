@@ -1,0 +1,80 @@
+{
+  "name": "espresso-specs-dataset",
+  "title": "Espresso Machines & Coffee Grinders Empirical Dataset",
+  "description": "Creator-verified specification matrix across 88 espresso SKUs (53 espresso machines and 35 coffee grinders) grounded in 709 timestamped review citations on Espresso Delta (https://espressodelta.com/).",
+  "homepage": "https://espressodelta.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "espresso_machines",
+      "path": "data/espresso_machines.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "sku_id", "type": "string" },
+          { "name": "brand", "type": "string" },
+          { "name": "model", "type": "string" },
+          { "name": "price_usd", "type": "number" },
+          { "name": "price_tier", "type": "string" },
+          { "name": "boiler_type", "type": "string" },
+          { "name": "pid", "type": "boolean" },
+          { "name": "heat_up_time_min", "type": "number" },
+          { "name": "portafilter_diameter_mm", "type": "number" },
+          { "name": "boiler_capacity_ml", "type": "number" },
+          { "name": "factory_opv_pressure_bar", "type": "number" },
+          { "name": "opv_external_adjustment", "type": "boolean" },
+          { "name": "steam_heat_up_time_sec", "type": "number" },
+          { "name": "preinfusion_support", "type": "boolean" },
+          { "name": "video_count", "type": "integer" },
+          { "name": "citation_count", "type": "integer" },
+          { "name": "canonical_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "coffee_grinders",
+      "path": "data/coffee_grinders.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "sku_id", "type": "string" },
+          { "name": "brand", "type": "string" },
+          { "name": "model", "type": "string" },
+          { "name": "price_usd", "type": "number" },
+          { "name": "price_tier", "type": "string" },
+          { "name": "burr_size_mm", "type": "number" },
+          { "name": "burr_geometry", "type": "string" },
+          { "name": "retention_g", "type": "number" },
+          { "name": "retention_with_bellows_g", "type": "number" },
+          { "name": "retention_without_bellows_g", "type": "number" },
+          { "name": "rpm_min", "type": "integer" },
+          { "name": "rpm_max", "type": "integer" },
+          { "name": "variable_rpm", "type": "boolean" },
+          { "name": "single_dose", "type": "boolean" },
+          { "name": "stepless", "type": "boolean" },
+          { "name": "espresso_capable", "type": "boolean" },
+          { "name": "video_count", "type": "integer" },
+          { "name": "citation_count", "type": "integer" },
+          { "name": "canonical_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "espresso_catalog",
+      "path": "data/espresso_catalog.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}

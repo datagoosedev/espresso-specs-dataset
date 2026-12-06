@@ -18,6 +18,12 @@ Clean, affiliate-free specification dataset covering **88 models** (**53 espress
 | `data/espresso_machines.csv` | 53 | CSV | Boiler architecture, PID control, heat-up time, OPV pressure, steam readiness, and portafilter size |
 | `data/coffee_grinders.csv` | 35 | CSV | Burr diameter, flat vs conical geometry, single-dose retention (with/without bellows), RPM range |
 | `data/espresso_catalog.json` | 88 | JSON | Unified normalized catalog with summaries, workflow insights, pros/cons, and canonical URLs |
+| `datapackage.json` | — | JSON | Frictionless Data Package schema descriptor for all CSV and JSON resources |
+| `examples/quickstart_analysis.py` | — | Python | Zero-dependency summary script for machine, grinder, and citation counts |
+
+## Companion Bench Telemetry Slice
+
+For a curated 55-unit Apache Parquet bench-telemetry benchmark (`33` machines, `22` grinders) with factory OPV bar, PID distribution, and bellows retention measurements, see [espressodelta/prosumer-espresso-bench-telemetry](https://github.com/espressodelta/prosumer-espresso-bench-telemetry) ([Hugging Face](https://huggingface.co/datasets/bitemporal/prosumer-espresso-bench-telemetry) · Zenodo DOI [`10.5281/zenodo.24826479`](https://doi.org/10.5281/zenodo.24826479)).
 
 ## Quickstart (Python / pandas)
 
